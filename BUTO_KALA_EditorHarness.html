@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>BUTO KALA - Editor Audit Harness v2</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;max-width:900px;margin:0 auto;padding:40px 28px 80px;color:#1c1713;background:#fdfaf2;line-height:1.65}
+h1{font-size:2.2em;border-bottom:4px solid #C9A227;padding-bottom:12px}
+h2{color:#8E2323;border-bottom:2px solid #2E5E3A;padding-bottom:6px;margin-top:2em}
+h3{color:#2E5E3A;margin-top:1.6em}
+code{font-family:Consolas,monospace;background:#efe6cf;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#1A1714;color:#f3e9cf;padding:18px;border-radius:8px;overflow-x:auto;line-height:1.5}
+pre code{background:transparent;color:inherit;padding:0}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:.92em}
+th,td{border:1px solid #b8a77a;padding:7px 10px;text-align:left}
+th{background:#2E5E3A;color:#fff}
+blockquote{border-left:5px solid #C9A227;background:#f7efda;margin:1em 0;padding:10px 18px}
+hr{border:none;border-top:2px solid #C9A227;margin:2.2em 0}
+@media print{body{background:#fff} pre{break-inside:avoid}}
+</style></head><body>
+<div style="background:#1A1714;color:#f3e9cf;padding:14px 18px;border-radius:8px;font-family:sans-serif;font-size:.9em">
+<b>BUTO KALA - Editor Audit Harness v2 (Downloadable HTML)</b> - Tip: press <b>Ctrl+P</b> and Save as PDF for a print copy, or use the PDF file in the same folder.
+</div>
+<h1>BUTO KALA - EDITOR'S AUDIT HARNESS</h1>
+<h3>Shonen Jump / Kodansha desk standard - Benchmarks: ONE PIECE (world &amp; longevity) × ATTACK ON TITAN (twists) × EVANGELION (character love) × FULLMETAL ALCHEMIST (fair rules)</h3>
+<p><strong>Status: HARNESS FIRST - no rewrite is approved until this passes. (vHarness, pre-rewrite)</strong></p>
+<blockquote>
+<p><strong>Editor's promise (the standard every chapter must meet):</strong> Logical without a timeline hole a 15-year-old can spot - Twists that recontextualise everything - Humour that's smart enough to quote - Characters readers <em>miss</em> between chapters - A world detailed enough to live in, travel in, and collect - and an ending image Indonesia will remember in ten years.</p>
+</blockquote>
+<hr />
+<h2>§0. HOW A TOP EDITOR RUNS THIS (the desk process)</h2>
+<ol>
+<li><strong>One-page pitch test</strong> - editor can retell logline + ending image after one read. FAIL = premise not yet sharp.</li>
+<li><strong>Ne / chapter-by-chapter audit</strong> - every chapter scored on the 15-dimension card (§1) <em>from finished pages</em>, not beats. Ship bar in §1.</li>
+<li><strong>Continuity lock</strong> - the trackers in §2 updated every chapter. A contradiction found later = chapter bounces.</li>
+<li><strong>Red-team meeting per arc</strong> - editor asks only killer questions (§3). Storyteller must answer from the Rule Registry (§2), never invent on stage.</li>
+<li><strong>Popularity &amp; memory check</strong> - after each arc: can readers name (a) favourite character + why, (b) one collectable they hunt, (c) the last cliffhanger image? If not, next arc rebalance. (Serialized-manga reality: Luffy/Nami/etc. live or die by this; so do we.)</li>
+</ol>
+<hr />
+<h2>§1. THE 15-DIMENSION EDITOR SCORECARD (0-5 each - 75 total)</h2>
+<p><strong>Ship bar: 62/75 with NO dimension 2 and NO hard-gate fail (§2). below 50 = do not draw.</strong></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Dimension</th>
+<th>What a Jump/Kodansha editor demands</th>
+<th>Benchmark lesson</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Hook / first image</strong></td>
+<td>Ch.1 image retellable in one breath a week later</td>
+<td>One Piece: Luffy's stretch + dream line in 3 pages</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Protagonist engine</strong></td>
+<td>Hero <em>causes</em> disasters; absence would stop the plot</td>
+<td>Eren / Shinji: remove them, story dies</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Twist architecture</strong></td>
+<td>Doors locked in sequence; each reveal reframes Ch.1</td>
+<td>AoT: basement recontextualises 100 chapters</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Logical consistency</strong></td>
+<td>Timeline, ages, distances, injuries, who-knows-what all reconcile (§2)</td>
+<td>FMA: every rule pays off fairly</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Accuracy (internal + cultural)</strong></td>
+<td>Island biology, geography, step physics, economy - and respectful, checked Indonesian cultures/languages</td>
+<td>One Piece islands each have ecology + food + custom</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>World lived-in</strong></td>
+<td>Districts have jobs, food, weather, festivals, laws - not backdrops (§6)</td>
+<td>Readers want to <em>live</em> there, not just visit</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Travel &amp; ships</strong></td>
+<td>Movement rules + vehicles consistent everywhere (§7); a named ship with crew + job</td>
+<td>One Piece: the ship <em>is</em> a character</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Character love</strong></td>
+<td>Each lead: want + wound + kindness + competence + vulnerability + signature line/action (§4)</td>
+<td>Eva/AoT: fans tattoo the lines</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Smart humour</strong></td>
+<td>Character/situation/callback gags, timed as pressure valves, never mocking the dead/children (§5)</td>
+<td>OP comedy makes tragedy land harder</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Antagonist philosophy</strong></td>
+<td>One-sentence case readers half-believe</td>
+<td>Wirasa/Choir/Van der Meer standard</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>Price &amp; irreversibility</strong></td>
+<td>Loss stays lost (districts shed, names spent)</td>
+<td>AoT grief economy</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Ending inevitability</strong></td>
+<td>Finale is the only act consistent with wounds + rules</td>
+<td>Eva: acceptance, not explosion</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>Collectable system</strong></td>
+<td>In-world objects readers hunt IRL (§8): steps, verses, motifs, masks, ledgers</td>
+<td>OP Vivre Cards / Wanted posters effect</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>Franchise (Indonesia)</strong></td>
+<td>Regional cultures honoured, merchandise/festival/lesson potential without sacred misuse (§9)</td>
+<td>A national IP, not a skin on an import</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Re-read &amp; retell</strong></td>
+<td>Ch.1 contains finale meanings; the one-sentence retell spreads by word of mouth</td>
+<td>"You have to read the island one"</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>§2. LOGICAL CONSISTENCY SYSTEM (the non-negotiables editors actually check)</h2>
+<h3>2.1 Rule Registry (single source of truth - every rule gets an ID; no rule may change silently)</h3>
+<p>Format: <code>R-## | Rule | First shown (Ch.__) | Used to solve (Ch.__) | Status</code>
+Bootstrapping entries the rewrite MUST lock before Ch.1 is drawn:
+- R-01 Walking cycle/timing (when, how fast, step length in km, turn radius)
+- R-02 Step-Keeper physiology (how joints/hearing/transformation work, limits, cost)
+- R-03 Song-steering (cadence imprint mechanism, few-wrong-word rules, counter-song limits)
+- R-04 Shedding mechanics (what cracks, who can ride, Ledger rules)
+- R-05 Heart/cooling (why 27 steps, why now, what arrival does district-by-district)
+- R-06 Travel times (on-back roads, ropeways, sea ships vs walking speed - §7)
+- R-07 Population logistics (water, rice, waste, step-port trade windows - §6)
+- R-08 Kompeni capability limits (why fleets can't simply chain the legs; what charges can/can't do)</p>
+<h3>2.2 Trackers updated EVERY chapter (the continuity sheets)</h3>
+<ol>
+<li><strong>Master Timeline:</strong> story nights/steps, ages in years, 62/80-year history dates, injuries/healing, who joined/died when.</li>
+<li><strong>Geography State Map:</strong> position/orientation of island, each district (attached / shedding / shed / anchored), each ship, each character - per chapter. A character cannot be in two districts; a ship cannot outrun the island's wake without a shown method.</li>
+<li><strong>Knowledge Matrix:</strong> rows = secrets (Door 1-4, Choir orders, Laras's cadence, Ledger contents), columns = characters; mark KNOWN / SUSPECTS / HIDES. A reveal may only land if the matrix allows it.</li>
+<li><strong>Cause-Chain Log:</strong> every chapter's disaster must trace to a prior shown cause (including Laras's own hums). "And then luckily-" is an automatic bounce.</li>
+<li><strong>Contradiction Log:</strong> editors enter every suspected hole; chapter ships only when log is empty for that arc.</li>
+</ol>
+<h3>2.3 Known continuity bugs the harness already caught (fix in bible BEFORE rewrite)</h3>
+<table>
+<thead>
+<tr>
+<th>Bug</th>
+<th>Contradiction</th>
+<th>Locked fix (candidate - editor to approve)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wirasa's age</td>
+<td>"80 years ago young priest" + now 78 = impossible</td>
+<td>Great Binding <strong>62 years ago</strong>; Wirasa was 16, a prodigy singer; now 78. Choir custody = 62 years, one long lifetime of guilt</td>
+</tr>
+<tr>
+<td>Retno's timeline</td>
+<td>Lost eye at 19, "30 years ago" + now 34 = impossible</td>
+<td>Last great shedding <strong>15 years ago</strong> (Retno 19, loses eye/squad); Ledger of Standing kept 15 years; her silence = 15 years of guilt. All "30 years" references -&gt; 15</td>
+</tr>
+<tr>
+<td>Why now?</td>
+<td>Island walked quietly 60+ years, now wakes</td>
+<td>R-05: Heart cooling crosses threshold + Choir head's death removes the anchor-voice (Ch.~16 reveal, seeded Ch.4 bell)</td>
+</tr>
+<tr>
+<td>Step distance</td>
+<td>27 steps to Warm Sea - how far is a step?</td>
+<td>R-01: one step  one valley-width (~40-60 km at night pace); 27 steps  a gulf crossing. Shown by landmarks passing, never narrated as numbers dump</td>
+</tr>
+<tr>
+<td>Food/water</td>
+<td>A country on a moving back: irrigation?</td>
+<td>Vein-rivers run from Heart down flanks (gravity holds while walking - established Ch.5 camp scene); step-ports restock at anchorages (§6/§7)</td>
+</tr>
+<tr>
+<td>Kompeni vs legs</td>
+<td>Why not chain/attack the legs directly?</td>
+<td>R-08: leg strikes create tidal bores; chains part at Step 3 demonstration (Arc 2). Charges only work at joints during turns - hence the villain's whole plot</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>§3. RED-TEAM QUESTION BANK (editor asks; bible must already answer)</h2>
+<p><strong>Logic:</strong> Why does the island walk only at night? What wakes it? Why didn't it heal during 62 circling years? Why can't districts evacuate to the mainland ahead? What stops a district from simply being towed? How do giants eat/sleep at joints? Why do carriers obey a song, not ropes? <strong>Economy:</strong> Who pays Step-Keepers? What does the island export from a moving back? What happens to currency/rice prices when a step shortens a trade route overnight? <strong>Ships:</strong> How does any ship catch/predict a walking coastline? Where does the flagship resupply? <strong>Character:</strong> Why doesn't Laras just refuse to sing - and what does refusal cost (shown Ch.37)? Why does the Choir obey a kind old man - or does it obey <em>him</em> at all anymore? <strong>Twist fairness:</strong> List Door 3's planted hums with chapter numbers. If &lt;3 before Ch.24, FAIL. <strong>Ending:</strong> What does "standing still" cost <em>each</em> lead, not just Laras? If only she pays, FAIL (see §4 costs shared).</p>
+<hr />
+<h2>§4. MAKING AUDIENCES FALL IN LOVE (Eva/One Piece character standard)</h2>
+<p><strong>The 6-Point Love Sheet (every lead, audited per arc):</strong>  Clear Want a teen can say in 5 words  Wound/Lie that <em>acts</em>  One unmistakable Kindness (the panel readers screenshot)  One Competence (what they're the best at, shown)  One Vulnerability (where they break or ask for help - hedgehog rule: confessions happen while carrying someone)  Signature line/action/motif (repeatable, merch-able, meme-able without mockery).
+- <strong>Crew rule (One Piece):</strong> each arc gives 1 lead a <em>personal</em> spotlight chapter whose outcome changes a relationship, not just lore. Popularity check after each arc (§0.5).
+- <strong>Love is earned by cost:</strong> Laras's courage, Jaka's map-burning, Citra's defiance, Retno's reading, Bhagawan's final kindness, Dimas's stillness - readers fall for <em>choices</em>, not designs. Design sheets support; choices convert.
+- <strong>Shared finale costs (resolute ending):</strong> Laras gives the anchor-song her voice; Dimas gives up "walking is normal" (chooses a district as a child of the new shore); Citra gives up the Choir; Jaka gives up the perfect map. Everyone pays one childhood assumption. That's a resolute, satisfying close - not one girl's erasure.</p>
+<hr />
+<h2>§5. SMART HUMOUR DOCTRINE (Jump-grade comedy inside horror)</h2>
+<p><strong>Rules:</strong>  Gags come from <em>character</em> (Citra's festival shoes vs geology; Jaka's maps being confidently wrong; Retno's dry ledger-voice) or <em>situation</em> (a country tilting during dinner; step-sleds stuck in mud) or <em>callbacks</em> (extra plate, stillness game) - never random modern slang, never mocking the dead, children, or sacred practice.  Timing: one laugh per chapter minimum; one dark smile within 2 pages after dread (pressure valve so tragedy lands).  Ratio target: ~85% earnest / 15% humour - humour makes the 85% hurt more.  Every gag must be drawable as a 4-panel bonus mini-comic (Jump tankobon omake culture - franchise gold).
+<strong>Gag ledger (seed, all character-true):</strong> Citra packing 11 outfits for "one inspection"; Jaka apologising to the ground; Retno entering "weather: geology" in the ledger; Dimas beating adults at standing still; Step-Keeper Pak Karta politely waiting for the island to finish a sneeze; Van der Meer's crew seasick <em>on land that walks</em>; Choir mothers gossiping in perfect harmony.</p>
+<hr />
+<h2>§6. WORLD DETAIL BIBLE (lived-in standard - checklist)</h2>
+<p>Per district: <strong>icon, motif (batik/weave pattern - designed, not copied sacred), food, weather/step-effect, job, festival, dialect flavour-word, law/custom, travel link (§7).</strong> Island-wide systems to lock: vein-river irrigation &amp; step-tilt drainage; step-port trade windows (anchorage days); rice economy + name-ledger credit; plurality of faiths coexisting (temple, ancestral, river/forest observances - respectful syncretism, consultants check); step-wave weather (surf, fog banks at joints); ecology of shedding (new reefs/islands, displaced wildlife of the back). <strong>Accuracy gate:</strong> regional consultants (Java, Bali, Batak, Dayak, Toraja, Sulawesi, NTT voices) review terms, dress, rites before print; glossary in tankobon backs. No sacred text/rite is used as a puzzle prop without respectful framing.</p>
+<h2>§7. TRAVEL AROUND A WALKING ISLAND - SHIPS &amp; ROUTES (canon to lock)</h2>
+<ol>
+<li><strong>On-foot roads (the back):</strong> ridge roads that bend at seams; travel time measured in <em>steps survived</em>, not km. 2. <strong>Alat Layang ropeways:</strong> canopy/temple-roof pulley lines between districts - fast, weather-limited, teen-action friendly. 3. <strong>Seam ferries:</strong> hanging basket-cabins on root-bridges over cracks; stop when a district sheds - schedule boards read "next step, island willing." 4. <strong>Step-sleds (Luncur):</strong> wheeled sleds that descend flanks during daytime anchorages to shoreline markets. 5. <strong>SEA SHIP - Perahu Langkah (the flagship, new):</strong> a pinisi-inspired wooden sailing ship whose crew is the island's post/rescue service. Her job: sail <em>ahead</em> of the island's route to the next anchorage, plant <strong>Lentera Langkah</strong> (step-lanterns) marking the safe turn corridor, carry the Ledger mail, and ferry shed-district refugees to the nearest shore. Her hull has deployable root-runners so she can <em>dock onto a leg-port platform</em> and ride one step (dangerous, prestigious, scarce). <strong>Story jobs:</strong> (a) travel-time continuity anchor, (b) rescue vehicle for shed districts, (c) Van der Meer's prize - the Kompeni want her charts. Captain candidate: a Logbook-keeper character to be cast in rewrite (works with Retno's ledger theme). 6. <strong>Kompeni steam gunboats:</strong> cannot keep station with a walking coast - hence charts, charges, and hunger for Perahu Langkah's lantern charts. <strong>Continuity law:</strong> no journey resolves faster than its mode allows; the Geography State Map (§2.2) enforces it.</li>
+</ol>
+<h2>§8. COLLECTABLE SYSTEM (in-world objects = real-world franchise)</h2>
+<table>
+<thead>
+<tr>
+<th>Collectable</th>
+<th>In-world logic</th>
+<th>Reader hunt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>27 Step Stones (Batu Langkah)</strong></td>
+<td>Each step-end caves mark a toe-stone; Step-Keepers collect/crack them</td>
+<td>27-stone set across chapters/volumes; motif per district</td>
+</tr>
+<tr>
+<td><strong>Wrong-Word Songbook</strong></td>
+<td>Children's song printed per volume; one word altered by the Choir</td>
+<td>Spot-the-word game; answer key in final volume (F6)</td>
+</tr>
+<tr>
+<td><strong>Ledger Name Tags</strong></td>
+<td>Wooden tags entered in the Ledger of Standing</td>
+<td>Character-name tags as merch; lost names = rare "blank tag"</td>
+</tr>
+<tr>
+<td><strong>District Motifs</strong></td>
+<td>Each district's designed weave/batik-style pattern</td>
+<td>Trading cards / cloth goods; consultant-approved originals</td>
+</tr>
+<tr>
+<td><strong>Step-Keeper Masks</strong></td>
+<td>Festival masks shaped like joint-giants (child-safe, cheerful)</td>
+<td>Indonesia festival collabs; Dimas's mask is the hero SKU</td>
+</tr>
+<tr>
+<td><strong>Perahu Langkah model &amp; Lentera Langkah lanterns</strong></td>
+<td>Ship + step-lanterns</td>
+<td>Model kit / lantern merch for step-festivals (§9)</td>
+</tr>
+<tr>
+<td><strong>Batu Benih (seed stones)</strong></td>
+<td>Stones shed with districts that seed new islands</td>
+<td>Finale blind-box energy: "which district will yours become?"</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Editor rule:</strong> every collectable must be <em>diegetic first</em> (the story needs it) and merch second. No naked SKU insertions.</p>
+<h2>§9. INDONESIA FRANCHISE STANDARD</h2>
+<p>One Piece proved a fictional world can become a nation's shared playground. BUTO KALA's route: districts = honoured regional inspirations (consultant-checked), dalang frame = wayang storytelling heritage, song = a chantable Indonesian children's-song phenomenon, step-festivals = community events (stillness games, lantern rows) any school/city can run safely. <strong>Gates:</strong> language/term accuracy sign-off; no sacred-rite-as-gag; regional motifs designed <em>with</em> consultants, credited in print; educational edition potential (geography of a moving homeland = migration, belonging, climate displacement - taught through story, never preached). <strong>Success image:</strong> an Indonesian teenager humming the ten verses, arguing about the wrong word, with a Step Stone in their pocket. That's the franchise.</p>
+<h2>§10. HARD GATES (any fail = chapter does not ship)</h2>
+<ol>
+<li>Price paid on-page - 2. Exactly one mystery door moves - 3. Fair-play clues 3 - 4. Song/rule shown before used - 5. Geography/State-Map respected - 6. Knowledge Matrix allows the reveal - 7. Humour present, correctly sourced, never cruel - 8. One character-love beat (kindness/competence/vulnerability) - 9. Collectable/story object continuity respected - 10. Cultural-accuracy checklist signed for any new rite/term/motif.
+<strong>Ship bar:</strong> 62/75, no dimension 2. <strong>Arc bar:</strong> every arc ends with screenshot image + cliffhanger + one name added to the Ledger (story or literal).</li>
+</ol>
+<p><em>Editor's Harness v1 - lock the rules, track the world, make them laugh, make them love them, then break their hearts fairly. Now the rewrite may proceed - under audit.</em></p>
+<hr />
+<h2>§11. HARNESS v2 IMPROVEMENTS - what was weak, what to add (auditing the audit)</h2>
+<blockquote>
+<p>A Jump/Kodansha editor would bounce v1 too: strong standards, weak operating mechanics. These 10 upgrades turn the harness from a checklist into a <em>system a real teen serial can survive on.</em></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Weakness in v1</th>
+<th>v2 Improvement (adopt before rewrite)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>15 dimensions double-count</strong> (PriceEnding, ConsistencyAccuracy) and inflate scores</td>
+<td><strong>Two-tier system:</strong>  RED gates (pass/fail only: Logic, Price, Fair-Play, Cultural sign-off, Geography/Knowledge) +  GOLD score - only 6 scored dimensions weekly: Hook, Agency, Door, Love, Humour, Ending. Line editors score Gold; readers never see Red math</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Scores are vibes</strong> - no anchor examples, one rater</td>
+<td><strong>Calibration anchors:</strong> one written 1/3/5 example scene per Gold dimension in the bible; every chapter double-scored: writer self-score + teen blind-rater score. Gap &gt;1 = editor meeting</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>No actual readers tested</strong></td>
+<td><strong>Teen test panel (the Jump survey habit):</strong> before Ch.4 publishes, 5-10 teens 13-17 read Ch.1-3 blind. Measure: recall image next day, laughed where, cried where, "read Ch.4?" yes/no. No chapter ships on author intent alone</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Trackers are bureaucracy</strong> (5 sheets nobody maintains weekly)</td>
+<td><strong>One-page State Map (visual):</strong> single page per arc - island position, districts, ships, cast pins, night/step counter. Updated by the assistant editor in 10 minutes/chapter. If it doesn't fit one page, the geography is too complicated - simplify the story, not the sheet</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Rules can silently drift</strong></td>
+<td><strong>Rule Registry v1.0 LOCK:</strong> rules R-01...R-08 frozen before Ch.1 draws. Any change needs editor sign-off + a retro-clue patch chapter/line. Retcons are debt; log them in the Contradiction Log with interest</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Cultural accuracy = "consultants check"</strong> (vague, token-risk)</td>
+<td><strong>Culture Board with teeth:</strong> named advisor roles per region represented, <em>paid and credited in print</em>, a written Red-Line list (rites/terms never used as gags or puzzle props), and a sensitivity pass by a reader from each represented culture - not one generalist</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Collectables designed before proof</strong> (merch-before-story risk)</td>
+<td><strong>Stage-gate:</strong> Vol.1 = diegetic seeds only (stones/tags appear in story, no product push). Products unlock only after (a) reader panel hunts them unprompted, and (b) Vol.1 sells. Story first, SKU second - always</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>No production reality</strong> (weekly serials die on schedule, not story)</td>
+<td><strong>Sustainability gate (Jump practice):</strong> 3 finished chapters banked before launch; realistic pages/week cap; Gold scores may not be bought with creator burnout - editor bounces chapters that required a heroically unsustainable week twice in a row</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Travel times hand-waved</strong></td>
+<td><strong>Transport Matrix (lock in bible):</strong> table of mode × speed × capacity × weather limit (roads, ropeways, seam ferries, step-sleds, Perahu Langkah, gunboats). Every journey in every chapter cites the matrix row. The State Map enforces it</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Accessibility &amp; IP missing</strong></td>
+<td><strong>Readability pass:</strong> dialogue 12 words/line average in Ch.1-3, glossary by <em>action</em> not footnotes, colour palette checked for colour-vision safety, panel-silence comprehension test (mute the words - does the step still read?). <strong>IP/legal checklist:</strong> title trademark search, folklore sources documented, motif originals credited, publisher/adaptation rights logged before franchise talk</td>
+</tr>
+</tbody>
+</table>
+<p><strong>v2 additions to the weekly loop (15 minutes, every chapter):</strong>
+1. Teen rater scores Gold-6 blind (before seeing author scores). 2. State Map updated + photographed into the arc file. 3. One gag tested aloud - if nobody laughs at the read-through table, rewrite the gag, not the audience. 4. Readability pass (mute test). 5. Red gates signed or bounced - no partial credit on .</p>
+<p><strong>What v1 got right (keep):</strong> Price/Fair-Play/Song-Fairness hard gates, shared-cost finale, diegetic-first collectables, Perahu Langkah as continuity anchor, consultant credit mandate. v2 keeps the teeth, adds the operating system.</p>
+<p><em>Editor's Harness v2 - a harness that audits itself annually, or it becomes the bureaucracy that kills the goose. Lock it, test it on teens, then rewrite under it.</em></p>
+</body></html>

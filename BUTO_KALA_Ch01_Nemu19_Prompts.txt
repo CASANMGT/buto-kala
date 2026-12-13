@@ -1,0 +1,67 @@
+BUTO KALA - CHAPTER 1 NEMU (rough storyboard) PROMPTS - 19 PAGES
+================================================================
+Paste GLOBAL STYLE + ONE page prompt at a time into ChatGPT Image / Nano Banana.
+Right-to-left manga reading. Loose pencil thumbnails. NO text/letters in panels.
+Download each, rename P01..P19, save to buto_kala_art/ch01_nemu/
+Then return images for the editor meeting.
+
+GLOBAL STYLE (paste at START of every prompt):
+Rough manga storyboard page (nemu), loose pencil thumbnail sketch, black and white pencil on paper, right-to-left reading, simple expressive figures with costume silhouettes, dynamic panel borders (wide panel = wide scene, close panel = faces/hands), margin arrows for camera movement, absolutely no dialogue text, no letters, no words, no numbers, no colour, no screentones. Shonen manga name layout draft.
+
+----------------------------------------------------------------
+P01 - HOOK / TITLE
+One full-page panel only: dawn, Indonesian fishing harbour stranded in vast grey mud flats at low tide, tilted fishing boats, gulls; tiny 17yo girl foreground (high black ponytail with red cord, indigo work clothes) standing ankle-deep in mud looking at empty horizon; a water-filled footprint beside her boot rippling in slow pulse rings; distant hazy green shoulders above treeline. Title space empty at top.
+
+P02 - FESTIVAL / CAST, 5 panels right-to-left
+[1 wide] Inland Indonesian harvest festival square morning, bamboo stalls, blank bunting, crowds, volcano behind roofs. [2 medium] 17yo girl hauling tall blank banner pole, determined. [3 close] thin boy hugging sketchbook, anxious. [4 medium] elegant noblewoman (low bun, maroon-gold festival dress) picking through wet cobbles, dry annoyed face. [5 wide] volcano over rooftops.
+
+P03 - EXTRA PLATE, 3 panels
+[1 medium warm] Indonesian bamboo house kitchen, mother cooking at stove; small 9yo boy carefully setting table with FOUR bowls - one extra place at end. [2 close] extra plate and bowl, steam. [3 medium] older sister (ponytail) ruffling boy hair, holding cassava, soft smile; hanging lamp swings slightly off-vertical.
+
+P04 - STILLNESS GAME + SONG PLANT, 4 panels, musical notes only
+[1 wide] 9yo boy standing perfectly still arms-out on tilting floorboards, tongue out concentrating, festival home behind. [2 medium] ring of children clapping slow rhythm in square. [3 medium] kind priest (white headcloth, cream robes) passing with offering tray, gentle smile, trembling hand. [4 medium] noblewoman mouthing song, serene, eyes closed.
+
+P05 - MAP WRONG, 3 panels
+[1 close] boy hands holding sketchbook, drawn map road misaligned with page edge, pencil stopped mid-line, knuckles white. [2 medium] thin boy looking up at ponytail girl, worried realization. [3 wide] festival crowd all turning heads inland together.
+
+P06 - NEWS ARRIVES, 4 panels fast
+[1 wide] mud-covered runner bursting into festival square pointing inland, villagers recoiling, stools overturned. [2 close] gamelan gong swinging by itself on stall frame. [3 medium] ponytail girl + noblewoman turning alarmed. [4 wide] uphill road visibly curving and tilting toward green ridge in distance.
+
+P07 - RETNO ARRIVES, 3 panels
+[1 wide] cart tilted wrong-angle climbing bending road, teenagers in rope harnesses hauling ropes. [2 medium] weathered 34yo woman captain (black eyepatch, short greying hair, ledger under arm) walking against tilt calmly like weather. [3 close] captain looking at ridge with quiet recognition, one hand flat on tilting ground taking pulse, teenagers staring.
+
+P08 - FESTIVAL ANYWAY, 3 panels
+[1 wide] elders in human chain passing steaming cooking pots hand-to-hand over opening crack in festival square. [2 medium] 9yo boy standing perfectly still on tilting bench arms out, eyes shut, winning. [3 medium] older sister watching proud/afraid, mother with pot, captain gripping ledger tight-jawed.
+
+P09 - GROUND KEEPS TIME (silent), 3 panels almost no balloons
+[1 extreme close] tea surfaces in cups rippling in slow rings, hanging lamp a few degrees off vertical, steam bending sideways. [2 wide frozen crowd] gamelan player mallet stopped mid-air, dancers halted, all faces toward flooded terraces sloshing uphill. [3 medium] ponytail girl kneeling palm flat on ground listening, dawning expression.
+
+P10 - THE HAND (page-turn reveal), 2 panels
+[1 close] colossal mud-caked human hand gentle, dirty fingernails, snapped gold anklet, sliding under lip of oldest rice terrace, water sheeting off mud. [2 wide low angle] tiny farmers standing on rising terrace holding hoes, buffalo sitting, looking up at underside of their own field against dawn sky.
+
+P11 - TERRACE LIFTS (hero full page + bottom strip)
+[big panel] 16m green farmer giant (mottled green-black skin, swollen belly, kind human eyes, too many teeth, peeling festival gold face paint, prayer beads grown into neck, pale fused blade at skull base, shredded festival clothes) carrying whole flooded rice terrace level on one hand like tray, tiny farmers aboard, volcano behind. [bottom strip] tiny ponytail girl running up tilting bund toward him keris raised dwarfed.
+
+P12 - KERIS LOWERED / THE HUM (silent centre), 4 panels
+[1 close] giant face filling panel bending down kind hungry eyes peeling paint. [2 medium] ponytail girl lowering keris, open palm raised calming. [3 close] girl humming eyes closed, tiny musical notes. [4 medium] giant huge head slowly turning toward her listening, water pouring from chin.
+
+P13 - THE NAME, 3 panels
+[1 extreme close] giant face mouth half-open mid-word searching expression (empty balloon, no letters). [2 medium] elderly widow on rising terrace hands to mouth in recognition grief. [3 close] ponytail girl frozen staring up keris forgotten lowered. Empty balloon only, no text.
+
+P14 - THE CORRECTION, 4 panels
+[1 medium] kind priest (white headcloth, cream robes) running in raising small bronze bell singing eyes closed, musical notes bursting. [2 wide] giant slowly turning away from sea beginning vast circle still carrying terrace level, farmers waving. [3 wide] festival crowd cheering children waving blank flags relief. [4 close quiet] ponytail girl alone foreground watching giant shoulders slump walking wrong way, raised humming hand fallen. Musical notes only, no lyric text.
+
+P15 - AFTERMATH / SECRET SKETCH, 3 panels
+[1 wide] giant receding circling at dawn carrying terrace smaller distance. [2 close] empty festival chairs warm plates abandoned hoe steaming cup. [3 over-shoulder] thin boy secretly sketching giant turn arrow curving toward small ponytail girl figure in sketchbook (abstract arrows only), closing book guilty determined, girl watching unsmiling. No readable words.
+
+P16 - RETNO PULSE + LEDGER, 3 panels
+[1 medium] captain eyepatch kneeling at crack palm flat on ground eyes closed listening. [2 close] her whispering mouth shaping a word (no letters), thin cigarette smoke curl. [3 medium] ponytail girl kneeling beside concerned, captain closing ledger finality looking horizon.
+
+P17 - CARRYING (crew heart), 4 panels
+[1 wide] human chain villagers carrying elders, steaming pots, small shrine statue hand-to-hand over bending road coastline dawn. [2 medium] noblewoman mud-spattered festival dress carrying screaming toddler one hip casserole other hand furious magnificent. [3 medium] elderly widow carrying shrine top and ponytail girl carrying its heavy base grim humor. [4 close tender] girl humming carrying, tilt easing fraction nobody notices.
+
+P18 - SEAM CROSSING, 4 panels action
+[1 wide] crack splitting open mid-crossing road edges at different angles layered soil strata cart hanging tilted by ropes over gap passengers clutching rails. [2 medium] noblewoman catching falling baby one-handed gripping rope heroic shocked. [3 wide] ponytail girl swinging horizontal on rope line hauling cart far wheel across last metre full weight ponytail whipping. [4 medium] cart thudding far side crowd relief captain anchoring rope one arm clutching ledger other.
+
+P19 - CLIFFHANGER WALKING VILLAGE, 3 panels
+[1 wide dusk] coastal village every house standing lights coming on window by window smoke bending sideways shoreline uphill boats tilted. [2 medium] doorway family holding each other laughing too loud lamp flames all bending east like grass, small boy placing flower beside extra plate on table serious. [3 full-width night] pull-back whole lit village constellation moving slowly steadily across dark land toward returning sea, crescent moon tally scratch in corner, ponytail girl silhouette watching from ridge. No text.
