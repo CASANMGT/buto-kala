@@ -17,6 +17,7 @@
 ## Production packs
 - **[Ch.1 Publish-Ready Prompts](BUTO_KALA_Ch01_PublishReady_Prompts.md)** (+ `.txt` copy-paste) — cover + 19 pages, full dialogue
 - **[Ch.2–4 Publish-Ready Prompts](BUTO_KALA_Ch234_PublishReady_Prompts.md)** (+ `.txt`)
+- **[Ch.9–12 Publish-Ready Prompts — Arc 2: Lands It Sheds](BUTO_KALA_Ch912_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.9–12](BUTO_KALA_Ch912_CouncilAudit.md)
 - **[Ch.5–8 Publish-Ready Prompts — Arc 1 complete](BUTO_KALA_Ch5678_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.5–8](BUTO_KALA_Ch5678_CouncilAudit.md)
 - **[Visual Masterbook](BUTO_KALA_Visual_Masterbook.md)** — character/creature/setting sheets + ChatGPT & Nano Banana prompts
 - **[Nano Banana Visual Pack (PDF)](BUTO_KALA_NanoBanana_Visual_Pack.pdf)**
