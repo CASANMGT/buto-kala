@@ -7,6 +7,91 @@ PUBLISH MANGA PAGE - Delicate Watercolour Linework style: ultra-fine elegant ink
 CAST: LARAS 17 Indonesian girl warm medium-brown skin long wavy black ponytail faded red cord scar through left eyebrow indigo clothes rope harness keris at hip. JAKA 17 boy tan skin messy black hair sketchbook ochre jacket. CITRA 18 noblewoman low bun gold flower pin maroon-gold dress. RETNO 34 captain eyepatch over left eye short greying hair ledger under arm. BHAGAWAN 45 priest white udeng cream-white robes trembling right hand. DIMAS 9 boy round face gap-tooth cream shirt. NAKHODA SARI 50s ship captain weathered brown skin silver-streaked hair headscarf lantern staff. STEP-KEEPER GIANTS huge gentle humans fused pale blade at skull base festival paint peeling prayer beads in skin.
 ```
 
+
+## §2 FULL TEXT SCRIPT (Lettering Master) — ALL DIALOGUE / CAPTIONS / SFX
+**Chapters 13-16 · 76 pages · Every line below MUST appear exactly as lettered in finals.** Generated prompt text is a draft; this section is the letterer's master (proof finals against it — esp. song-word swaps *pagi → MEMUTAR*).
+
+### Chapter 13
+- **P01 MARKET GROANS AT DAWN:** DOCKMASTER: "Pasar akan lepas! Orang dulu, barang belakangan!" | SFX: root GROAN
+- **P02 NAMES BEFORE GOODS:** RETNO: "Nama! Naik! Barang menyusul!" | SFX: oars
+- **P03 THE SHOULDER LIFTS THE GATE:** FOREMAN: "Pelan! Pintu pasar berat!" | SFX: timber strain
+- **P04 CITRA IGNORES THE BELL (for now):** CITRA: "Nanti. Anak ini dulu." | SFX: bell distant
+- **P05 CHILDREN'S STALLS EMPTY:** (no dialogue) | SFX: wind
+- **P06 THE HUM AT THE PIER:** (humming notes only) | SFX: hum + water
+- **P07 SEPARATION OF MARKET SHELF:** CAPTAIN SARI (hail): "Pasar lepas! Semangat!" | SFX: parting surf
+- **P08 VAN'S DREAM SAILS:** VAN DER MEER (quiet): "…tanah keringku berlayar lagi." | SFX: sails
+- **P09 WAVING ACROSS WATER:** DIMAS: "Dari jauh pun aku menang!" | SFX: laughter across water
+- **P10 JAKA MAPS A FREE PORT:** JAKA: "Di luar lingkaran… pelabuhan bebas." | SFX: pencil
+- **P11 ENTERED STANDING (MARKET):** RETNO: "Pasar. Tercatat berdiri." | SFX: pencil firm
+- **P12 THE LATE VERSE:** BHAGAWAN (soft singing): "…berangkat MEMUTAR…" | SFX: bell fade
+- **P13 LANTERNS CORRIDOR:** SAILOR: "Jalur lentera bersih!" | SFX: navigation bells
+- **P14 MARKET FEAST AFLOAT:** MARKET WOMAN: "Makan di pelabuhan baru!" | SFX: feast soft
+- **P15 DRY FLANK CRACKS Faint:** FARMER: "Tanah kering kita retak." | SFX: dry crack
+- **P16 SUMMONS DELIVERED:** RUNNER: "Panggilan Ibu. Ke Punggung Kuil." | SFX: token bell
+- **P17 THE SHELF LOOKS BACK:** CAPTION: "Pasar tidak hilang. Pasar memilih berlayar." | SFX: surf
+- **P18 SMALL GIANTS AT DRY JOINTS:** (small bell notes) | SFX: tired bells
+- **P19 CLIFFHANGER - NEXT TURN ORDERED:** CAPTION: "Besok, tanah kering akan memilih." | SFX: HEART BELLS
+### Chapter 14
+- **P01 DRY DAWN:** ELDER (Dry): "Tanah kita retak halus. Dengar." | SFX: dry wind
+- **P02 HOME IS A PLANTATION:** CITRA (quiet): "Rumah mereka sekarang perkebunan." | SFX: distant work bells
+- **P03 HARVEST VOTE FESTIVAL:** ELDER: "Kerja dulu. Suara menyusul dengan tangan." | SFX: festival work
+- **P04 THE SMALL KEEPERS:** WORKER: "Istirahat, kecil. Putaran selesai." | SFX: small bells
+- **P05 LARAS ARGUES FOR HOME:** LARAS: "Kalau lepas, kalian pulang. Tanahnya ingat!" ELDER: "Pulang ke perkebunan, nak?" | SFX: wind
+- **P06 CITRA TRANSLATES WITH RESPECT:** CITRA: "Mereka tidak minta dikasihani. Minta didengar." | SFX: soft
+- **P07 READING THE NAMES TO CHOOSE:** RETNO: "Satu nama, satu suara." | SFX: tags clink
+- **P08 THE VOTE:** ELDER: "Tetap di punggung yang berjalan ini!" | SFX: crowd assent
+- **P09 STAYING, ON PURPOSE:** WOMAN (Dry): "Kami tinggal. Kami memilih tinggal." | SFX: cheers
+- **P10 THE GIANT WHO WEEPS (refused):** SMALL KEEPER (broken): "Pulang…? Tidak?" | SFX: small sob
+- **P11 STILLNESS WITH A GIANT:** DIMAS: "Diam bareng. Menang bareng." | SFX: water still
+- **P12 SHIP OFFERS EVACUATION:** ELDER: "Terima kasih. Kami tetap di sini." | SFX: ship bell
+- **P13 OVERSEERS' DESCENDANTS (glimpse):** (no dialogue) | SFX: distant work song
+- **P14 JAKA ANCHORS THE DRY:** JAKA: "Mereka jangkar. Bukan beban." | SFX: pencil
+- **P15 BLESSING THE DRY FIELDS:** BHAGAWAN: "Tetaplah. Tetaplah dicintai." | SFX: soft bell
+- **P16 NIGHT HUM OF HOME:** (children giants humming, notes) | SFX: night hum
+- **P17 ENTERED:** STAYED (LEDGER): RETNO: "Tercatat: memilih tinggal." | SFX: pencil
+- **P18 CITRA PACKS THE UNIFORM:** CITRA: "Ibu memanggil. Aku harus pergi." | SFX: cloth fold
+- **P19 CLIFFHANGER - SUMMONS ANSWERED:** CAPTION: "Putri kuil itu pulang ke ibunya. Tanahnya tidak." | SFX: ropeway + bells
+### Chapter 15
+- **P01 TOKEN IN HAND:** CITRA: "Kalau aku kembali, aku kembali sebagai saksi." | SFX: bell small
+- **P02 ROPEWAY ASIDE:** LARAS (calling up): "Jangan lupa bawakan masalah!" CITRA: "Selalu!" | SFX: pulley
+- **P03 THE LETTER (Bhagawan):** BHAGAWAN: "Buka setelah aku jauh. Maafkan caraku." | SFX: paper
+- **P04 ARROWS CONFRONTATION:** JAKA: "Setiap belokan… ke arahmu." LARAS: "Bukan aku—" | SFX: page snap
+- **P05 SILENCE TEST AT JOINT:** FOREMAN: "Kadensenya hilang! Pegang tali!" | SFX: uncertain bells
+- **P06 THE STEP WITHOUT HER:** LARAS (caption): "Tanpa suaraku pun tanah bisa berjalan. Pelan. Mahal." | SFX: ropes strain
+- **P07 RETNO MEDIATES WITH NAMES:** RETNO: "Kalian berdua dengarkan daftarnya dulu." | SFX: names soft
+- **P08 DIMAS IMITATES SAFELY:** WORKER: "Anak itu juga?" | SFX: child hum
+- **P09 MOTHER'S VOICE OVER RIDGE:** CHOIR (distant singing notes): | SFX: wind song
+- **P10 LANTERN ROUTE THORNY:** SARI: "Lentera dua! Anginnya jahat hari ini!" | SFX: wind sails
+- **P11 FAREWELL TO FREE MARKET:** MARKET VOICE (distant): "Pelabuhan bebas menyapa!" | SFX: bells far
+- **P12 DRY CHILDREN WAVE:** CHILD KEEPER: "Tinggal… baik." | SFX: small bells
+- **P13 CHAINS WARN:** SURVEYOR: "Beban rantai naik." | SFX: chain hum
+- **P14 CARRYING THE APOLOGY:** JAKA (small): "…makasih." LARAS: "Jangan hilang lagi di peta." | SFX: footsteps
+- **P15 NIGHT COMPENSATION II:** BHAGAWAN (whisper): "Aku menambal yang tak bisa kukatakan." | SFX: stones
+- **P16 CITRA'S CHOICE STATED:** CITRA (caption): "Aku pergi sebagai saksi, bukan utusan." | SFX: wind heights
+- **P17 HEART BELLS SHARP:** (alarm bells) | SFX: HEART COMMAND
+- **P18 ENVELOPE GIVEN:** JAKA: "Simpan. Kalau aku berani, aku baca sendiri." | SFX: paper
+- **P19 CLIFFHANGER - TEMPLE GATE:** CAPTION: "Di atas, ibunya bernyanyi lingkaran. Di bawah, tanahnya pulang." | SFX: choir + pulse clash
+### Chapter 16
+- **P01 HEART DIAGNOSIS AT DAWN:** HERALD: "Jantung mendingin. Pulau harus pulang untuk sembuh." | SFX: heart bells slow
+- **P02 THE TALLY LOCK:** RETNO: "Empat puluh langkah total." LARAS: "Tersisa dua puluh tujuh." | SFX: carving
+- **P03 STATE OF THE ISLAND (map moment):** JAKA: "Bukan satu pulau lagi di peta. Tapi rumah-rumah." | SFX: pencil
+- **P04 KEEPERS FATIGUE:** FOREMAN: "Lutut raksasa butuh istirahat." | SFX: quiet bells
+- **P05 CHAIN WARNING DEMO:** SURVEYOR: "Jangan tarik kakinya!" | SFX: chain scream small
+- **P06 LANTERNS TO WARM SEA:** SARI: "Jalan pulang ditandai malam ini." | SFX: lanterns
+- **P07 CITRA AT THE GATE (inside):** MOTHER (singing notes): | SFX: choir light
+- **P08 TWO CADENCES (public):** BHAGAWAN (singing): "…MEMUTAR…" | SFX: dual rhythm
+- **P09 CONSCIOUS HUM (fraction):** LARAS (caption): "Aku memilih. Untuk pertama kali, aku memilih." | SFX: hum chosen
+- **P10 JAKA GIVES THE MAP:** JAKA: "Untukmu. Gambarlah yang benar." | SFX: paper wind
+- **P11 LEDGER OF STANDING READ:** RETNO: "Yang lepas… yang tinggal… yang bebas…" | SFX: names chorus
+- **P12 STILLNESS AT COUNTDOWN:** DIMAS: "Aku tetap menang di hitungan mundur!" | SFX: crowd
+- **P13 MARKET LANTERNS ANSWER:** MARKET VOICE (distant): "Selamat berjalan pulang!" | SFX: lantern bells
+- **P14 DRY SMALL GIANTS SLEEP:** (small bells silent) | SFX: night
+- **P15 VAN WATCHES THE LEAN:** VAN DER MEER (quiet): "Pulang… seperti tanahku tidak bisa." | SFX: sea
+- **P16 HEART COMMAND LOUDER:** HERALD: "PUTAR!" | SFX: command bells
+- **P17 THE STEP THAT LEANS HOME:** CAPTION: "Satu langkahnya pulang. Sendiri." | SFX: STEP splash
+- **P18 PACKING FOR TEMPLE RIDGE:** LARAS: "Besok kita naik ke ibunya Citra." | SFX: packing
+- **P19 CLIFFHANGER - MOTHER'S GATE:** CAPTION: "Langkah tersisa dua puluh tujuh. Di atas, lagu ibunya. Di bawah, langkah pulang." | SFX: choir + pulse
+
 ## CHAPTER 13 — Pasar yang Berlayar Sendiri (The Market Sails Away Alone)
 **Story:** Market Shelf separates whole as a free-port island; ledger names before goods; Van watches his dry-land dream sail; Citra receives her mother's formal summons. Cliffhanger: Dry Flank cracks and must choose.  **Council chapter score (post-fix): 89/100.**
 

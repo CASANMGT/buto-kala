@@ -7,6 +7,91 @@ PUBLISH MANGA PAGE - Delicate Watercolour Linework style: ultra-fine elegant ink
 CAST: LARAS 17 Indonesian girl warm medium-brown skin long wavy black ponytail faded red cord scar through left eyebrow indigo clothes rope harness keris at hip. JAKA 17 boy tan skin messy black hair sketchbook ochre jacket. CITRA 18 noblewoman low bun gold flower pin temple robe over camp clothes. RETNO 34 captain eyepatch over left eye short greying hair ledger under arm. BHAGAWAN 45 priest white udeng cream robes trembling right hand (custody). DIMAS 9 boy round face gap-tooth cream shirt. NAKHODA SARI 50s ship captain silver-streaked hair headscarf lantern staff. STEP-KEEPERS huge gentle humans fused pale blade at skull base. NAGA KEEPER colossal serpent-neck giant at mountain joint.
 ```
 
+
+## §2 FULL TEXT SCRIPT (Lettering Master) — ALL DIALOGUE / CAPTIONS / SFX
+**Chapters 25-28 · 76 pages · Every line below MUST appear exactly as lettered in finals.** Generated prompt text is a draft; this section is the letterer's master (proof finals against it — esp. song-word swaps *pagi → MEMUTAR*).
+
+### Chapter 25
+- **P01 MOUNTAIN TILTS DOWN:** CAPTION: "Gunungnya turun ke laut." | SFX: tilt creak
+- **P02 THE NECK AT THE JOINT:** NAGA KEEPER (work notes): | SFX: deep bells
+- **P03 TERRACE ROUTINE:** FARMER: "Airnya turun sekarang! Manfaatkan!" | SFX: water rush
+- **P04 JAKA'S PEOPLE:** ELDER GUNUNG: "Jaka kecilku. Kau pulang ke tanah bergerak." | SFX: gamelan soft
+- **P05 MAP ARROWS DOWNHILL:** JAKA (caption): "Gunung ini berjalan menuruni dirinya." | SFX: pencil
+- **P06 NAMES OF THE RIDING DISTRICT:** RETNO: "Gunung tercatat menunggang." | SFX: tags
+- **P07 ROBE OVER CAMP CLOTHES (Citra travels):** VILLAGER: "Putri kuil berjalan di lumpur?" CITRA: "Berjalan." | SFX: mud steps
+- **P08 WATER UPHILL EFFORT:** LARAS: "Tahan— airnya ke kita!" | SFX: splash
+- **P09 STILLNESS ON SLIDING TERRACE:** DIMAS: "AKU MENANG DI GUNUNG TURUN!" | SFX: crowd laugh
+- **P10 LANTERNS BELOW THE MOUNTAIN:** SARI (distant hail): "Jalur baru di bawah gunung!" | SFX: ship bell
+- **P11 MARKET LANTERNS ANSWER:** MARKET VOICE (distant): "Kami melihat gunungnya turun!" | SFX: lantern bells
+- **P12 CUSTODY BELL STEADIES:** BHAGAWAN (singing notes, distant): | SFX: custody song
+- **P13 ELDER CHOOSES THE RIDE:** ELDER: "Kita menunggang turun. Bersama." | SFX: assent
+- **P14 GRAVE MARKERS AT THE SEAM:** (no dialogue) | SFX: wind
+- **P15 THE MOUNTAIN STEP:** FOREMAN: "Langkah gunung! Pegang!" | SFX: STEP mountain
+- **P16 HUM AT THE NECK:** (humming notes only) | SFX: hum motif
+- **P17 ARROW WRITTEN AGAIN:** (no dialogue) | SFX: pencil underline
+- **P18 NIGHT TERRACES MOVING:** CAPTION: "Kampung halamannya bergerak menuruni langit." | SFX: night water
+- **P19 CLIFFHANGER - GRAVE EDGE CRACKS:** JAKA (whisper): "Kuburannya… di bibirnya." | SFX: stone crack
+### Chapter 26
+- **P01 GRAVE MARKERS AT DAWN:** ELDER: "Leluhur kita di bibir tanah ini." | SFX: morning quiet
+- **P02 CAN THEY RIDE? (asked plainly):** LARAS: "Tidak bisakah mereka ikut?" ELDER: "Akarnya di potongan ini, Nak." | SFX: wind
+- **P03 MIDWAY ANCHOR PROPOSAL:** ELDER: "Kita berhenti di tengah. Setengah pulang." | SFX: tags
+- **P04 ROOTS IN THE SEAM:** FARMER: "Akarnya menyatu dengan jahitan lama." | SFX: soil
+- **P05 PACKING HOMES, LEAVING GRAVES:** (no dialogue, work sounds) | SFX: packing cloth
+- **P06 TWO LISTS (Retno):** RETNO: "Yang hidup di daftar ini. Yang tinggal di daftar itu." | SFX: pencil
+- **P07 STILLNESS AMONG STONES:** DIMAS: "Diam untuk mereka juga." | SFX: quiet laugh
+- **P08 NAGA SINGS SLOWER:** (slow work notes) | SFX: slow bells
+- **P09 JAKA BURNS THE MASTER MAP:** JAKA (caption): "Peta sempurna membuat orang merasa aman. Peta itu bohong." | SFX: fire
+- **P10 ASH ON THE WIND:** CITRA (soft): "Api yang baik. Api yang jujur." | SFX: wind
+- **P11 THE MIDWAY ANCHOR LANDS:** ELDER: "Berhenti di tengah. Hidup di tengah." | SFX: settle groan
+- **P12 FAREWELL TO THE GRAVES:** (singing notes from shore) | SFX: farewell song
+- **P13 FIRST MEAL ON NEW SHORE:** MOTHER (Gunung): "Makan di tengah. Rumah juga." | SFX: meal
+- **P14 SHIP SUPPLIES THE MIDWAY:** SARI: "Dari pasar bebas. Dengan nama tercatat." | SFX: ship bell
+- **P15 CUSTODY BELL (funeral tone):** (slow bell) | SFX: funeral bell
+- **P16 SONG INSTEAD OF MAP:** CHILDREN (song caption): "Satu pulau berangkat pagi…" | SFX: guiding song
+- **P17 SEED STONE PLANTED:** DIMAS: "Tumbuh jadi pulau kecil." | SFX: stone set
+- **P18 NIGHT ON THE MIDWAY:** CAPTION: "Mereka tidak pulang. Mereka berhenti di tengah — dan itu juga rumah." | SFX: night
+- **P19 CLIFFHANGER - SURVEY CHAINS AT ANCHOR:** SURVEYOR: "Tandai jangkar barunya." | SFX: chain
+### Chapter 27
+- **P01 FREE PORT DAWN:** MARKET CHIEF: "Pelabuhan bebas buka!" | SFX: harbour bells
+- **P02 THE CLERK'S DESK:** CLERK (caption): "Rumahku di peta. Rumah mereka datang ke mejaku." | SFX: desk
+- **P03 NAMES ARRIVE ON PAPER:** MOTHER (shed): "Nama kami tercatat di kapal Ibu." CLERK: "Di sini juga sekarang." | SFX: stamp thud
+- **P04 HER CHART, THEIR ARRIVAL:** CLERK (caption): "Petaku yang benar… jadi terlalu kecil." | SFX: wind
+- **P05 VAN Hears PROSPERITY (distant):** OFFICER: "Pasar bebas untung, Tuan." VAN: "Aku dengar." | SFX: distant bells
+- **P06 LANTERN SEMAPHORE REPORT:** JAKA: "Lentera itu daftar nama, bukan cahaya." | SFX: lantern code
+- **P07 DRY ISLET ANSWERS:** DRY ELDER (distant hail): "Kami tetap!" | SFX: small bells
+- **P08 HAMLET ISLAND GAMES:** CHILDREN: "Siapa goyang kalah!" | SFX: games
+- **P09 SARI DOCKS AT FREEDOM:** SARI: "Rumah baru butuh nama lama." | SFX: dock bells
+- **P10 REPORT REACHES THE GROUP:** CITRA: "Mereka baik-baik saja. Di luar lingkaran." | SFX: lantern light
+- **P11 MAP OF OUTSIDE DOTS:** JAKA: "Di luar lingkaran ada rumah-rumah." | SFX: pencil
+- **P12 WITNESS TESTIMONY WRITTEN:** CITRA: "Aku saksi. Tuliskan begitu." | SFX: writing
+- **P13 STILLNESS ACROSS THREE SHORES:** DIMAS (shouting across): "TIGA PANTAI! SATU MENANG!" | SFX: laughter
+- **P14 CUSTODY HEARS FREEDOM BELLS:** (distant harbour bells) | SFX: bell muffled
+- **P15 OVERSEER CHILDREN AT FENCE (seed payoff):** (no dialogue) | SFX: distant work song
+- **P16 THE STAMP DECISION:** CLERK (soft): "Selamat datang di peta baru." | SFX: STAMP
+- **P17 CONSTELLATION OUTSIDE CIRCLE:** CAPTION: "Di luar lingkaran, rumah-rumah baru menyala." | SFX: lanterns
+- **P18 CHAINS PREPARED:** VAN: "Siapkan rantai kaki. Besok." | SFX: chain
+- **P19 CLIFFHANGER - HARBOUR THAT STAYS:** CAPTION: "Dia belajar hari itu: rumah bisa datang dan pergi." | SFX: harbour bell
+### Chapter 28
+- **P01 JOINT INSPECTION DAWN:** FOREMAN: "Periksa lutut. Periksa rantai juga." | SFX: joint creaks
+- **P02 CHARGES PLANTED (silhouette):** (no dialogue) | SFX: mist
+- **P03 RETNO TELLS ONE PERSON:** RETNO: "Satu orang saja dulu. Kau." JAKA: "…Aku." | SFX: wire
+- **P04 KEEPER FATIGUE:** WORKER: "Istirahat, raksasa. Kami jaga." | SFX: soft bells
+- **P05 EARLY FIRE (no gore):** SFX: BAM (muffled) | SFX: dust
+- **P06 RESCUE ROPES:** LARAS: "Tarik! Tanganku— pegang!" | SFX: ropes
+- **P07 CONSCIOUS HUM SAVE:** CAPTION: "Untuk pertama kali aku memilih nadanya." | SFX: chosen hum
+- **P08 JAKA RECORDS IT:** JAKA (whisper): "Itu kamu. Deliberate." | SFX: pencil
+- **P09 CAMP CLOTHES COMMAND:** CITRA: "Nama dulu! Barang belakangan!" | SFX: orders
+- **P10 SHIP RESCUE LANTERNS:** SARI: "Lentera masuk! Tali keluar!" | SFX: lanterns
+- **P11 STILLNESS IN DUST:** DIMAS: "Aku masih menang!" | SFX: dust settle
+- **P12 CUSTODY BELL ALARM:** BHAGAWAN (calling rhythm notes): | SFX: alarm bell
+- **P13 CONFRONTATION WITH LEDGER:** RETNO: "Nama-nama ini. Satu meledak, kau membunuhnya." VAN: "…Aku melihatnya." | SFX: wind
+- **P14 VAN'S PAUSE COSTS HIM:** OFFICER: "Tuan—" VAN: "Tunggu." | SFX: pause
+- **P15 NEW SCAR AT THE JOINT:** FOREMAN: "Bekas baru. Kita tandai." | SFX: creak
+- **P16 ARROW PAGE GIVEN:** JAKA: "Bacalah. Aku tidak sembunyi lagi." | SFX: page
+- **P17 CAMP REPAIRS AT NIGHT:** MOTHER: "Makan. Besok tanah memilih lagi." | SFX: night work
+- **P18 HEART SUMMONS KEEPERS:** HERALD: "Semua penjaga langkah! Ke sendi!" | SFX: SUMMONS
+- **P19 CLIFFHANGER - CHAIN STRAINS:** CAPTION: "Rantai itu bernyanyi. Tanahnya menjawab dengan langkah." | SFX: chain song + STEP
+
 ## CHAPTER 25 — Gunung Turun ke Laut (The Mountain Walks Down to the Sea)
 **Story:** Gunung district rides its mountain seaward with Naga joint-keeper singing descent; Jaka returns to his birth people; grave markers discovered at the seam edge. Cliffhanger: grave stone tilts on the crack.  **Council chapter score (post-fix): 88/100.**
 

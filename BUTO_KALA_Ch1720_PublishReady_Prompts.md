@@ -7,6 +7,91 @@ PUBLISH MANGA PAGE - Delicate Watercolour Linework style: ultra-fine elegant ink
 CAST: LARAS 17 Indonesian girl warm medium-brown skin long wavy black ponytail faded red cord scar through left eyebrow indigo clothes rope harness keris at hip. JAKA 17 boy tan skin messy black hair sketchbook ochre jacket. CITRA 18 noblewoman low bun gold flower pin maroon-gold dress. RETNO 34 captain eyepatch over left eye short greying hair ledger under arm. BHAGAWAN 45 priest white udeng cream-white robes trembling right hand. DIMAS 9 boy round face gap-tooth cream shirt. CHOIR MOTHERS older Indonesian women white-maroon temple dress singing veils/bells. STEP-KEEPER GIANTS huge gentle humans fused pale blade at skull base festival paint peeling prayer beads in skin.
 ```
 
+
+## §2 FULL TEXT SCRIPT (Lettering Master) — ALL DIALOGUE / CAPTIONS / SFX
+**Chapters 17-20 · 76 pages · Every line below MUST appear exactly as lettered in finals.** Generated prompt text is a draft; this section is the letterer's master (proof finals against it — esp. song-word swaps *pagi → MEMUTAR*).
+
+### Chapter 17
+- **P01 TEMPLE RIDGE ARRIVAL:** CAPTION: "Di punggung kuil, tanahnya bernyanyi." | SFX: bells
+- **P02 MOTHER'S EMBRACE:** MOTHER: "Suaramu pulang sebelum kakimu." | SFX: soft bells
+- **P03 CHOIR SHIFTS:** CHOIR (notes only): | SFX: harmony
+- **P04 GROUND SINGS BACK:** CHILD (whisper): "Lantainya menyanyi." | SFX: stone hum
+- **P05 JAKA MEASURES STAIRS:** JAKA: "Tangganya miring berkadar!" | SFX: string snap
+- **P06 TWO SONGS BELOW:** CHILDREN (caption song): "…berangkat pagi…" | SFX: two rhythms
+- **P07 THE OFFER OF HOME:** MOTHER: "Pulanglah ke barisan. Berhenti dikejar tanah." | SFX: cloth
+- **P08 LEDGER DELIVERED:** RETNO: "Catatan yang berdiri. Dan yang lepas." | SFX: pages
+- **P09 OLD COLLEAGUES:** SISTER: "Suara lamamu masih di sini, Tirta." | SFX: soft bells
+- **P10 STILLNESS IN THE HALL:** DIMAS: "Aku menang di kuil pun!" | SFX: elders laugh
+- **P11 SEA FROM THE RIDGE:** CAPTAIN SARI (distant hail): "Jalur lentera bersih!" | SFX: far bell
+- **P12 TRUE VERSE FROM BELOW:** LARAS (caption): "Dua lagu. Satu tanah." | SFX: wind two songs
+- **P13 STONE CIRCLE (temple):** JAKA (caption): "Batu kuil pun melingkar." | SFX: stone tap
+- **P14 DISCORD HEARTBEAT:** (no dialogue) | SFX: double pulse
+- **P15 TEA FORGIVENESS:** MOTHER: "Makan dulu. Berdebat setelah kenyang." | SFX: tea pour
+- **P16 PRACTICE TILT IN TEMPLE:** CHOIR SISTER: "Pegang! Lewat!" | SFX: cups saved
+- **P17 UNIFORM OR ROBE:** (no dialogue) | SFX: cloth
+- **P18 NIGHT SHIFTS LULLABY:** CHOIR (lullaby notes): | SFX: night harmony
+- **P19 CLIFFHANGER - ONE WORD:** MOTHER (singing caption): "…berangkat MEMUTAR, sayang…" | SFX: single note
+### Chapter 18
+- **P01 TEACHING THE CIRCLE (dawn):** MOTHER (singing): "…berangkat MEMUTAR…" | SFX: morning bells
+- **P02 SIXTY-TWO YEARS (silhouette history):** CAPTION: "Enam puluh dua tahun lalu, ibu-ibu pertama menyanyi agar tanahnya tidak tenggelam." | SFX: memory waves
+- **P03 THE MERCY CASE (walking):** MOTHER: "Lingkaran membuat kita hidup. Pulang membuat kita pecah." | SFX: steps
+- **P04 CITRA'S ANSWER:** CITRA: "Lingkaran membuat kita tidak pulang." | SFX: wind
+- **P05 TRUE VERSE BY WIND:** CHILDREN (wind song caption): "…berangkat pagi…" | SFX: wind song
+- **P06 MAP VS BELLS:** JAKA: "Lencengnya menggambar lingkaran yang sama." | SFX: bells
+- **P07 PARTIAL CONFESSION (Bhagawan):** BHAGAWAN: "Aku menyanyikan dua belokan. Itu saja yang kuminta kau tahu." | SFX: quiet
+- **P08 TEA AND CONTROL:** MOTHER: "Kau mendengung dengan irama nenekmu." LARAS: "Nenekku?" | SFX: tea
+- **P09 STILLNESS GAME, ELDERS JOIN:** ELDER CHOIR: "Aku masih diam!" | SFX: laughter
+- **P10 LEDGER IN ARCHIVE:** ARCHIVIST: "Catatan kami tidak punya nama yang lepas." RETNO: "Maka dengarkan sekarang." | SFX: pages
+- **P11 NAMES SUNG IN ARCHIVE:** CHOIR ELDER (soft name notes): | SFX: dust light
+- **P12 MARGIN DISCOVERY:** CITRA (caption): "Kata aslinya tidak dihapus. Disembunyikan." | SFX: page turn
+- **P13 ARGUMENT TILT:** CITRA: "Kata itu arah, Ibu!" MOTHER: "Kata itu hidup!" | SFX: tilt creak
+- **P14 WHY ONE WORD (asked plainly):** LARAS: "Kenapa satu kata diubah?" MOTHER: "Karena satu kata mengubah kemana tanah berjalan." | SFX: silence
+- **P15 HOME LEAN VS CIRCLE:** (dual bells/pulse) | SFX: rhythm war
+- **P16 CITRA HUMS TRUE (alone):** (humming notes only) | SFX: night
+- **P17 MOTHER AT DOOR:** (no dialogue) | SFX: door creak
+- **P18 BELL SUMMONS DUEL:** HERALD: "Duel lagu. Siang ini." | SFX: summons bell
+- **P19 CLIFFHANGER - TOMORROW'S SONG:** CAPTION: "Besok dia bernyanyi melawan ibunya." | SFX: note held
+### Chapter 19
+- **P01 DUEL HALL DAWN:** CAPTION: "Duel lagu dimulai dengan teh." | SFX: hall hush
+- **P02 TRUE VERSE BEGINS:** CITRA (singing caption): "Satu pulau berangkat pagi…" | SFX: true notes
+- **P03 MOTHER ANSWERS:** MOTHER (singing caption): "…berangkat MEMUTAR…" | SFX: circle harmony
+- **P04 TILES SLIDE I:** ELDER: "Pegang lantainya, bukan lagunya!" | SFX: tiles scrape
+- **P05 CARRYING THE ARTIFACTS:** JAKA: "Perpustakaan ini mau pindah!" | SFX: books
+- **P06 HOME LEAN WINS A BEAT:** (lean creak) | SFX: lean
+- **P07 CIRCLE STEADIES BEAT:** CHOIR: "Tetap… tetap…" | SFX: steady bells
+- **P08 TILE FALLS (no injury):** DIMAS: "Aku tangkap bunganya!" | SFX: tile clatter
+- **P09 FIRST LULLABY MEMORY:** (memory hum) | SFX: soft flashback
+- **P10 MOTHER'S FACE BREAKS:** (voice falters) | SFX: note waver
+- **P11 OVERLAP CRESCENDO:** BOTH (singing captions overlap): "…pagi… / …MEMUTAR…" | SFX: duel crescendo
+- **P12 LARAS HUM SYNCS (clue escalate):** JAKA (whisper): "…Itu kamu." | SFX: hum motif rising
+- **P13 ARROW MAP IN HALL:** (no dialogue) | SFX: dust drawing
+- **P14 PRIEST BETWEEN BELLS:** BHAGAWAN: "Dua-duanya ibu. Dua-duanya—" | SFX: bell shakes
+- **P15 STACK COLLAPSES (silhouette):** (paper flutter) | SFX: collapse soft
+- **P16 CITRA STOPS TO PROTECT:** CITRA: "Anak-anak dulu!" | SFX: protective
+- **P17 EMBRACE IN DUST:** MOTHER: "Suara pertama yang kuajarkan… itu pagi." | SFX: embrace hush
+- **P18 ISLAND PAUSES:** (silence beat) | SFX: heartbeat alone
+- **P19 CLIFFHANGER - TRUE WORD WHISPERED:** CAPTION: "Ibunya menyerahkan kata yang dihapus. Kepada siapa tidak ada yang tahu." | SFX: whisper note
+### Chapter 20
+- **P01 REPAIRS AT DAWN:** WORKER CHOIR: "Lantai dulu. Lagu belakangan." | SFX: work
+- **P02 SMALL HALL SUMMONS:** ELDER: "Pendeta Tirta. Ceritakan belokanmu." | SFX: hall echo
+- **P03 CONFESSION OF TWO TURNS:** BHAGAWAN: "Dua dusun. Aku menyanyikannya." | SFX: quiet
+- **P04 THE MERCY CASE, STAGED:** CHOIR ELDER (singing notes): | SFX: work + song
+- **P05 THE UNKNOWN INFLUENCE:** BHAGAWAN: "Ada irama lain. Aku menambal di sekitarnya." | SFX: pulse hint
+- **P06 LEDGER PROOF:** RETNO: "Urutan belokannya sama dengan urutan catatan ibu-ibu." | SFX: pages
+- **P07 STONE PATTERN EVIDENCE:** JAKA: "Batu-batu ini membentuk lingkaran." | SFX: stones
+- **P08 CITRA DEFENDS THE HAND:** CITRA: "Dia tangan. Bukan kepala." | SFX: hall hush
+- **P09 FLOWER AT THE NAME:** DIMAS: "Buat yang lepas." | SFX: flower
+- **P10 SHIP MESSAGE ARRIVES:** RUNNER: "Pasar aman. Kering tetap." | SFX: lantern
+- **P11 TESTIMONY SYNCED TO STEP:** (step-sync dialogue pauses) | SFX: STEP
+- **P12 WRONG BELL HABIT NOTICED:** (bell wrong note) | SFX: bell clue
+- **P13 GUARDS ARRIVE:** GUARD CAPTAIN: "Pendeta Tirta. Ikut kami." | SFX: staffs
+- **P14 MOTHER'S DELAY:** MOTHER: "Tahan sampai lagu malam." | SFX: pause
+- **P15 HUM IN THE HALL:** (hum notes only) | SFX: lamp steady
+- **P16 NAMES READ FOR ORDERS:** RETNO: "…Karta… dusun timur…" | SFX: names
+- **P17 KIND CORRECTION (trait):** BHAGAWAN: "…MEMUTAR, sayang." CHILD: "Oh." | SFX: soft
+- **P18 NIGHT SIDE HALL:** (no dialogue) | SFX: night bell silent
+- **P19 CLIFFHANGER - TRIBUNAL BELL:** CAPTION: "Pengadilan lagu akan dimulai. Dan tanahnya menunggu." | SFX: TRIBUNAL BELL
+
 ## CHAPTER 17 — Pura yang Membunyikan Tanah (The Temple Island That Rings the Land)
 **Story:** Arrival at Temple Ridge: Choir shifts sing the island in circles day and night; mother-daughter reunion; Citra sees two songs (dock children pagi vs temple memutar). Cliffhanger: mother correcting a child's word, tenderly.  **Council chapter score (post-fix): 86/100.**
 

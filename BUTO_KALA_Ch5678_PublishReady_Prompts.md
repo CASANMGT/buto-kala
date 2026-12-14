@@ -7,6 +7,91 @@ PUBLISH MANGA PAGE - Delicate Watercolour Linework style: ultra-fine elegant ink
 CAST: LARAS 17 Indonesian girl warm medium-brown skin long wavy black ponytail faded red cord scar through left eyebrow indigo clothes rope harness keris at hip. JAKA 17 boy tan skin messy black hair sketchbook ochre jacket. CITRA 18 noblewoman low bun gold flower pin maroon-gold dress. RETNO 34 captain eyepatch over left eye short greying hair ledger under arm. BHAGAWAN 45 priest white udeng cream-white robes trembling right hand. DIMAS 9 boy round face gap-tooth cream shirt. STEP-KEEPER GIANTS huge gentle humans fused pale blade at skull base festival paint peeling prayer beads in skin. NAKHODA SARI 50s ship captain weathered brown skin silver-streaked black hair in headscarf, captain's coat, lantern staff (distant silhouette ch7-8).
 ```
 
+
+## §2 FULL TEXT SCRIPT (Lettering Master) — ALL DIALOGUE / CAPTIONS / SFX
+**Chapters 5-8 · 76 pages · Every line below MUST appear exactly as lettered in finals.** Generated prompt text is a draft; this section is the letterer's master (proof finals against it — esp. song-word swaps *pagi → MEMUTAR*).
+
+### Chapter 5
+- **P01 MAP OF STEPS:** JAKA: "Aku tidak menggambar tempat lagi. Aku menggambar langkah." | SFX: strings creak
+- **P02 FERY DELAY:** OPERATOR: "Pelan-pelan. Tanahnya sedang berpikir." | SFX: rope CREEK
+- **P03 SHOULDER IRRIGATION:** FARMER: "Airnya ke kiri! Tahan— tahan!" | SFX: water rush
+- **P04 SURVEYOR STAKES:** SURVEYOR: "Tanda. Semua titik langkah." | SFX: stakes TENG
+- **P05 ROPEWAY RACE:** CITRA: "Aku naik tangga. Bermartabat." | SFX: pulley squeal
+- **P06 THE STONE PATTERN:** JAKA (caption): "Ini bukan penanda jalan." | SFX: stones click
+- **P07 ANOTHER STONE:** (no dialogue) | SFX: stone scrape
+- **P08 KIND DEFLECTION:** BHAGAWAN: "Makan dulu. Perjalanan jauh tidak suka perut kosong." | SFX: soft bell
+- **P09 ANKLE WORK:** STEP-KEEPER (work chant notes): | SFX: bell pattern TENG
+- **P10 LEDGER ROUTE NAMES:** RETNO: "Yang tercatat, yang tiba." LARAS: "Dan yang tidak?" | SFX: pages
+- **P11 STILLNESS ON THE FERRY:** DIMAS: "Diam! Siapa gerak kalah!" | SFX: basket sway
+- **P12 HEART BELLS ANSWER:** (bells only, no balloons) | SFX: TENG… (pulse answers)
+- **P13 CIRCLE RECOGNITION:** JAKA (caption): "Lingkaran. Semuanya lingkaran." | SFX: pencil stops
+- **P14 ONE WORD, WHY?:** LARAS: "Satu kata diubah. Kenapa?" BHAGAWAN: "Supaya kita tetap pulang untuk makan malam, nak." | SFX: wind
+- **P15 LANTERNS ON HORIZON:** CAPTAIN (distant): "Penanda langkah." | SFX: far bell
+- **P16 TALLY MILESTONE:** CAPTION: "Kami menghitung langkah sekarang. Bukan hari." | SFX: carving
+- **P17 KIDS SING CIRCLE:** CHILDREN (song caption): "Satu pulau berangkat MEMUTAR…" | SFX: clapping
+- **P18 THE PAUSE:** (no dialogue) | SFX: heartbeat skip
+- **P19 CLIFFHANGER - CIRCLE MAP:** JAKA: "Kita tidak pernah pergi ke mana-mana. Kita berputar." | SFX: pulse loud
+### Chapter 6
+- **P01 ROUTINE OF STEPS:** MOTHER: "Pegang. Lewat. Sarapan tetap sarapan." | SFX: STEP soft
+- **P02 STILLNESS CHAMPIONSHIP:** DIMAS: "Tiga… dua… satu… DIAM!" | SFX: crowd laugh
+- **P03 EXTRA PLATE & FLOWER:** DIMAS: "Buat yang berjalan jauh." | SFX: morning birds
+- **P04 DOCK SEPARATES:** DOCKMASTER: "Jembatan akar! Pegang ujungnya!" | SFX: wood KRAK
+- **P05 RACE THE SEAM:** LARAS (caption): "Rumahku di ujung jalan yang bergerak." | SFX: running gravel
+- **P06 ROPEWAY SHOES II:** CITRA (muffled): "Sepatu ini sudah resign." | SFX: pulley
+- **P07 CRACK CARTOGRAPHY:** JAKA: "Ukurnya berubah sambil kuukur!" | SFX: string snap
+- **P08 BROKEN SALT LINE:** BHAGAWAN: "Tetap. Tetap di garisnya." | SFX: bell small
+- **P09 GIANT LIFTS THE BEAM:** GIANT (humming notes): | SFX: beam GROAN
+- **P10 WINNING THE STEP:** DIMAS (whisper): "Menang." | SFX: STEP deep
+- **P11 NAMES ON THE FERRY:** RETNO: "Nama. Nama. Nama. Naik." | SFX: pencil
+- **P12 FLAG TORN:** SURVEYOR: "Titik tetap saya—" | SFX: flag snap
+- **P13 PAGI DIRECTION:** CHILDREN (caption): "Satu pulau berangkat pagi…" | SFX: surf
+- **P14 HUM AT THE FERRY:** (humming notes only) | SFX: hum motif
+- **P15 THE PRIEST NOTICES:** (no dialogue) | SFX: bell stops
+- **P16 PLATE FALLS:** MOTHER (quiet): "Masih bisa dipakai." | SFX: ceramic crack small
+- **P17 DOORWAY HOLD:** DIMAS: "Sekali lagi! Sekali lagi!" | SFX: STEP
+- **P18 EDGE GROAN:** (deep groan, no words) | SFX: GROUND GROAN
+- **P19 CLIFFHANGER - LAST BRIDGE:** CAPTION: "Jembatan terakhir menuju rumahku sedang berjalan pergi." | SFX: pulse
+### Chapter 7
+- **P01 LEDGER AT DAWN:** RETNO: "Nama-nama ini kubaca keras setiap pagi." | SFX: pages
+- **P02 FIFTEEN YEARS AGO (silhouette):** CAPTAIN (caption memory): "Lima belas tahun lalu." | SFX: wind memory
+- **P03 THE SHEDDING (silhouette):** (no dialogue) | SFX: silence
+- **P04 EYEPATCH SHADOW:** LARAS (present, soft): "Putri…" | SFX: lantern hiss
+- **P05 PARTIAL TRUTH, WALKING:** RETNO: "Tanah memilih. Kadang kita hanya yang selamat membawa daftarnya." | SFX: steps gravel
+- **P06 WRONG BELL HABIT:** BHAGAWAN (whisper): "Bukan sekarang." | SFX: bell wrong
+- **P07 LANTERNS AHEAD (Sari intro):** SAIL CAPTAIN (distant hail): "Jalur langkah bersih! Berlayar aman!" | SFX: far horn
+- **P08 CHAINS AT THE LEGS:** RETNO: "Mereka belajar." | SFX: chain clink
+- **P09 IRRIGATION RACE II:** FARMER: "Tahan— airnya naik!" | SFX: water rush
+- **P10 STILL DURING THE ANKLE STEP:** DIMAS: "Aku tetap menang!" | SFX: footfall distant
+- **P11 STONE CONFRONTATION (kind):** BHAGAWAN: "Lingkaran membuat kita makan malam." JAKA: "Lingkaran membuat kita tidak pulang." | SFX: paper soft
+- **P12 CHOIR SUMMONS:** CITRA: "Ibuku memanggil dengan lagu." | SFX: rapid bells
+- **P13 MINI SONG DUEL:** CHILDREN A: "…pagi…" CHILDREN B: "…MEMUTAR…" | SFX: clapping
+- **P14 ARROW WRITTEN:** (no dialogue) | SFX: pencil underline
+- **P15 NAMES AS GRACE:** RETNO: "…yang tersambung… yang tertinggal… terima kasih karena pernah." | SFX: fire
+- **P16 THE GROAN (wrong turn begins):** CAPTAIN: "Berhenti makan. Pegang tanahnya!" | SFX: GROUND GROAN
+- **P17 CORRECTION SUNG:** BHAGAWAN (singing caption): "Satu pulau berangkat MEMUTAR…" | SFX: bell urgent
+- **P18 HOME SHORE UNENTERED:** LARAS: "Tetap kosong." | SFX: page close
+- **P19 CLIFFHANGER - HEART COMMAND:** CAPTION: "Jantungnya memanggil kita berputar. Tanahnya ingin pulang." | SFX: HEART BELL
+### Chapter 8
+- **P01 LEGS AT DAWN (surveyor POV):** SURVEYOR (small): "…Itu kakinya." | SFX: surf bow wave
+- **P02 STEP DRILL, ALL DISTRICTS:** MOTHER (routines caption): "Pegang. Lewat." | SFX: step rhythm
+- **P03 JOINT WORKERS SONG:** CREW (work chant notes): | SFX: bell chorus
+- **P04 EXTRA PLATE DAWN:** DIMAS: "Buat yang berjalan jauh." | SFX: morning
+- **P05 THE STEP BEGINS:** (no dialogue) | SFX: STEP deep
+- **P06 TRAFFIC IN SYNC:** OPERATOR: "Irama! Semua irama!" | SFX: ropes pulley
+- **P07 JAKA MEASURES DELIGHT:** JAKA: "Empat puluh kilometer semalam! Indah sekali!" | SFX: string splash
+- **P08 CITRA CHOOSES MUD:** CITRA: "Tempel saja dulu. Nanti kubeli lagi." | SFX: squelch march
+- **P09 CIRCLE VS HOME TENSION:** BHAGAWAN (singing): "…berangkat MEMUTAR…" | SFX: dual bells
+- **P10 FINGER PULSE SYNC:** (no dialogue) | SFX: pulse sync
+- **P11 ENTERED BY HAND:** RETNO: "Mulai sekarang, tercatat." | SFX: pencil firm
+- **P12 FOOTPRINT POOL:** SURVEYOR: "Kita diukur olehnya." | SFX: water drip
+- **P13 PERAHU LANGKAH DOCKS:** NAKHODA SARI (hail): "Jalur langkah bersih!" | SFX: sail + bell
+- **P14 STILLNESS WINS ON STREET:** DIMAS: "TAHUN INI AKU MENANG!" | SFX: crowd cheer
+- **P15 PAGI TOWARD SEA:** CHILDREN (caption): "Satu pulau berangkat pagi…" | SFX: surf
+- **P16 FULL STEP FOOTFALL:** (deep footfall, no words) | SFX: FOOTFALL WAVE
+- **P17 THE PAUSE (Heart command):** HEART BELL (SFX): TENG— TENG— | SFX: silence beat
+- **P18 HOME TOOK A WALK II:** CAPTION: "Malam ini rumah berjalan. Kami berjalan bersamanya." | SFX: pulse steady
+- **P19 CLIFFHANGER - STEP ONE COMPLETE:** CAPTION: "Langkah pertama selesai. Seratus langkah berikutnya — pulang." | SFX: STEP + gulls
+
 ## CHAPTER 5 — Peta yang Berbohong (The Lying Map)
 **Story:** Jaka maps steps not places; seam ferry and shoulder farms; surveyor stakes along future footprints; marker stones reveal a CIRCLE pattern — the Choir's steering. Cliffhanger: 'We never go anywhere. We circle.'  **Council chapter score (post-fix): 83/100.**
 

@@ -7,6 +7,91 @@ PUBLISH MANGA PAGE - Delicate Watercolour Linework style: ultra-fine elegant ink
 CAST: LARAS 17 Indonesian girl warm medium-brown skin long wavy black ponytail faded red cord scar through left eyebrow indigo clothes rope harness keris at hip. JAKA 17 boy tan skin messy black hair sketchbook ochre jacket. CITRA 18 noblewoman low bun gold flower pin maroon-gold dress. RETNO 34 captain eyepatch over left eye short greying hair ledger under arm. BHAGAWAN 45 priest white udeng cream-white robes trembling right hand. DIMAS 9 boy round face gap-tooth cream shirt. CHOIR MOTHERS older women white-maroon temple dress. STEP-KEEPER GIANTS huge gentle humans fused pale blade at skull base festival paint peeling prayer beads in skin.
 ```
 
+
+## §2 FULL TEXT SCRIPT (Lettering Master) — ALL DIALOGUE / CAPTIONS / SFX
+**Chapters 21-24 · 76 pages · Every line below MUST appear exactly as lettered in finals.** Generated prompt text is a draft; this section is the letterer's master (proof finals against it — esp. song-word swaps *pagi → MEMUTAR*).
+
+### Chapter 21
+- **P01 ARCHIVE DAWN:** ARCHIVIST: "Daftar pertama dibuat ibu-ibu pertama." | SFX: scrolls
+- **P02 62 YEARS AGO (silhouette origin):** CAPTION: "Enam puluh dua tahun lalu, mereka memilih siapa yang naik ke tanah yang berjalan." | SFX: memory sea
+- **P03 TAGS INTO THE SEA:** (singing notes only) | SFX: water
+- **P04 A NAME DROPS:** (no dialogue) | SFX: tag sink
+- **P05 RETNO'S PIRATE COPY:** RETNO: "Punyaku bukan salinan. Punyaku perbaikan." | SFX: pages
+- **P06 TWO LEDGERS COMPARED:** JAKA: "Barisnya beda. Yang hilang… sengaja." | SFX: pencil
+- **P07 CITRA READS THE MARGIN:** CITRA (caption): "Namanya tidak hilang. Dihapus pelan-pelan." | SFX: page
+- **P08 TRIAGE AS MERCY (staged):** MOTHER: "Memilih yang selamat bukan dosa, Nak." | SFX: rice pour
+- **P09 ONE NAME, HELD UP:** LARAS: "Anak ini. Namanya tidak di daftar mana pun." | SFX: tag swing
+- **P10 CUSTODY SILHOUETTE:** (no dialogue) | SFX: night bell none
+- **P11 FLOWER FOR DROPPED NAMES:** DIMAS: "Buat yang tidak tercatat." | SFX: flowers
+- **P12 SHIP MAIL OF NAMES:** SAILOR: "Nama baru dari seberang!" | SFX: tags clink
+- **P13 TILT DURING ARGUMENT:** ARCHIVIST: "Pegang arsipmu!" RETNO: "Pegang arsipmu juga!" | SFX: scroll slide
+- **P14 A NAME SUNG BACK:** CHOIR ELDER (soft name notes): | SFX: name hum
+- **P15 FIRST ENTRY BY CITRA:** CITRA: "Terdaftar. Mulai sekarang." | SFX: stylus
+- **P16 CAPTAIN GIVES THE PAGE:** RETNO: "Jaga halamannya." CITRA: "Aku jaga namanya." | SFX: page slide
+- **P17 HOME LEAN COUNTER-BELLS:** (dual bells) | SFX: rhythm war
+- **P18 MOTHER WATCHES THE ENTRY:** (no dialogue) | SFX: door creak
+- **P19 CLIFFHANGER - PACT COUNCIL SUMMONED:** HERALD: "Dewan Heart. Besok. Semua distrik." | SFX: COUNCIL BELL
+### Chapter 22
+- **P01 REFUGEE CAMP NIGHT:** CAPTION: "Malam pembakaran seragam bukan malam sedih." | SFX: camp night
+- **P02 THE BUNDLE:** CITRA: "Seragam ini rapi. Hidupku tidak." | SFX: cloth
+- **P03 BURNING AT DAWN (silhouette):** (no dialogue) | SFX: fire sparks
+- **P04 NAMES BY LAMPLIGHT:** CITRA: "Satu nama, satu rumah dicatat." | SFX: brush
+- **P05 MOTHER ON THE RIDGE:** SISTER CHOIR (soft): "Dia membakar… bukan membenci kita." | SFX: smoke wind
+- **P06 HUM OVER CAMP:** (humming notes) | SFX: camp hush
+- **P07 ROUTES HOME (camp map):** JAKA: "Jalan pulangnya digambar bareng." | SFX: pencil
+- **P08 STILLNESS GAME (refugee kids):** DIMAS: "Diam! Sang juara datang!" | SFX: laughter
+- **P09 SHIP SUPPLY NAMES:** SARI: "Dari pasar bebas. Dengan nama." | SFX: ship bell
+- **P10 SIDE HALL HEARS FIRE:** (no dialogue) | SFX: night
+- **P11 SEWING CAMP CLOTHES:** CITRA: "Jahitanku buruk. Niatku baik." LARAS: "Cukup." | SFX: needle
+- **P12 THE PEN ROLE:** RETNO: "Tulis. Jangan minta izin." | SFX: stylus
+- **P13 RUNNER REPORTS THE FIRE:** RUNNER: "Putri Anda— membakar—" MOTHER: "Aku melihat asapnya." | SFX: steps rush
+- **P14 STEP THROUGH CAMP:** CITRA: "Pegang! Lewat!" | SFX: STEP + save
+- **P15 ROBE RETURNED FOLDED:** RUNNER: "Dari Ibu. Untukmu." | SFX: cloth
+- **P16 WORN, NOT OBEYED:** CITRA: "Dipakai. Bukan disuruh." | SFX: names
+- **P17 REPAIRING TENT TOGETHER:** DIMAS: "Tenda ini miring sempurna!" | SFX: laughter work
+- **P18 SUMMONS TO SING AGAIN:** HERALD: "Semua penyanyi. Ke Punggung Kuil!" | SFX: SUMMONS
+- **P19 CLIFFHANGER - ROBE OVER CAMP CLOTHES:** CAPTION: "Dia kembali sebagai saksi. Bukan utusan." | SFX: bells
+### Chapter 23
+- **P01 TRUE VERSE REHEARSAL:** CITRA (singing caption): "Satu pulau berangkat pagi…" | SFX: children notes
+- **P02 ELDER'S WARNING:** ELDER: "Tempatnya salah, Nak. Waktunya juga." | SFX: soft bell
+- **P03 SHE TEACHES ANYWAY:** CHILDREN: "…berangkat pagi…" | SFX: lean creak
+- **P04 THE LEAN BEGINS:** CAPTION: "Kebenaran juga bisa menjadi gempa." | SFX: tilt groan
+- **P05 SMALL LANDSLIDES, NO GORE:** FOREMAN: "Kosongkan jalur! Anak dulu!" | SFX: dust
+- **P06 RESCUE EFFORT:** JAKA: "Tarık! Tarik miring!" | SFX: ropes
+- **P07 TEMPLE EDGE NAMES:** RETNO: "Nama!" CITRA: "…keluarga atap biru…" | SFX: fast pencil
+- **P08 LANTERN ROUTE CHANGES:** SARI: "Lentera baru! Jalan pulang baru!" | SFX: lanterns
+- **P09 ISLETS ANSWER TRUE:** (lantern patterns, no words) | SFX: far bells
+- **P10 MOTHER'S COUNTER:** MOTHER (singing): "…berangkat MEMUTAR…" | SFX: counter bell
+- **P11 THREE CADENCES:** (hum motif rising) | SFX: three rhythms
+- **P12 NEW CORRIDOR MAPPED:** JAKA (caption): "Jalan pulang bukan lingkaran." | SFX: dust map
+- **P13 STILLNESS ON SLIDING STEPS:** DIMAS: "Masih menang!" | SFX: applause
+- **P14 CUSTODY SINGS STEADY:** BHAGAWAN (singing from custody): "…berangkat MEMUTAR…" | SFX: custody song
+- **P15 SCARRED EDGE SETTLES:** CAPTION: "Tempat yang benar dinyanyikan di waktu yang salah." | SFX: repair
+- **P16 GUILT, HELD GENTLY:** CITRA: "Aku mengajar terlalu cepat." MOTHER: "Kau mengajar dengan benar." | SFX: soft
+- **P17 ENTERED:** TEMPLE EDGE: RETNO + CITRA: "Tercatat." | SFX: pencil
+- **P18 REPAIR AS RECONCILIATION:** WORKER: "Tangan berikutnya!" | SFX: work song
+- **P19 CLIFFHANGER - PACT COUNCIL:** CAPTION: "Besok, ibu-ibu akan menawarkan lingkaran selamanya." | SFX: PACT BELL
+### Chapter 24
+- **P01 HEART COUNCIL DAWN:** HERALD: "Dewan Heart dimulai." | SFX: council bells
+- **P02 THE PACT PRESENTED:** MOTHER: "Berputar selamanya. Aman selamanya." | SFX: pact bell
+- **P03 WIRASA WATCHES (silhouette):** (no dialogue) | SFX: old bells
+- **P04 SCAR AS EVIDENCE:** DELEGATE: "Luka ini bukti lagu benar bisa melukai." | SFX: stone
+- **P05 MARKET MESSAGE (free port wins):** MARKET RUNNER: "Pasar bebas berlayar. Kami baik-baik saja." | SFX: harbour bells
+- **P06 DRY CHOICE HONOURED:** ELDER DRY: "Kami memilih tinggal. Hormati itu." | SFX: small bell
+- **P07 TEMPTATION (Shinji hesitation):** LARAS (caption): "Aman itu terdengar seperti rumah." | SFX: tilt
+- **P08 TWO MAPS:** JAKA: "Dua masa depan. Satu tanah." | SFX: paper flap
+- **P09 CITRA STANDS BETWEEN:** CITRA: "Aku saksi Ibu. Aku juga saksi yang lepas." | SFX: hush
+- **P10 FORMAL ARREST (Bhagawan):** GUARD CAPTAIN: "Pendeta Tirta, tahanan dewan." | SFX: bell surrender
+- **P11 COST OF THE PACT (names):** RETNO: "Selamanya aman. Selamanya tidak tercatat." | SFX: names
+- **P12 CHAINS OPTION (Van distant):** VAN (distant, quiet): "Atau berhenti di rantaitku." | SFX: ship bell
+- **P13 ISLAND LEANS DURING SILENCE:** (heartbeat louder than bells) | SFX: lean
+- **P14 DIMAS CENTER (stillness):** DIMAS: "Aku tidak goyang." | SFX: laughter tear
+- **P15 HEADSHIP OFFERED:** MOTHER: "Pimpin lingkaran bersamaku, Citra." | SFX: token
+- **P16 REFUSAL AS LEDGER:** CITRA: "Aku memegang nama-nama." | SFX: token
+- **P17 ADJOURNMENT (no signing):** HERALD: "Dewan ditunda. Tanah belum memutuskan." | SFX: dispersal bells
+- **P18 NIGHT SURVEY OF FUTURES:** SARI (distant hail): "Dua jalan malam ini." | SFX: lanterns
+- **P19 CLIFFHANGER - FIRST HOME STEP:** CAPTION: "Perjanjian ditunda. Langkah pulang tidak." | SFX: STEP HOME
+
 ## CHAPTER 21 — Daftar yang Dibuat Ibu (The Ledger the Mothers Made)
 **Story:** Origin of the Ledger of Standing: 62 years of triage naming who rides and who is dropped; Retno's annotated pirate copy; Citra enters a dropped name for the first time. Cliffhanger: pact council summoned.  **Council chapter score (post-fix): 87/100.**
 

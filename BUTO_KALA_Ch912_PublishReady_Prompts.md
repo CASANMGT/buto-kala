@@ -7,6 +7,91 @@ PUBLISH MANGA PAGE - Delicate Watercolour Linework style: ultra-fine elegant ink
 CAST: LARAS 17 Indonesian girl warm medium-brown skin long wavy black ponytail faded red cord scar through left eyebrow indigo clothes rope harness keris at hip. JAKA 17 boy tan skin messy black hair sketchbook ochre jacket. CITRA 18 noblewoman low bun gold flower pin maroon-gold dress. RETNO 34 captain eyepatch over left eye short greying hair ledger under arm. BHAGAWAN 45 priest white udeng cream-white robes trembling right hand. DIMAS 9 boy round face gap-tooth cream shirt. NAKHODA SARI 50s ship captain weathered brown skin silver-streaked black hair headscarf captain coat lantern staff. STEP-KEEPER GIANTS huge gentle humans fused pale blade at skull base festival paint peeling prayer beads in skin.
 ```
 
+
+## §2 FULL TEXT SCRIPT (Lettering Master) — ALL DIALOGUE / CAPTIONS / SFX
+**Chapters 9-12 · 76 pages · Every line below MUST appear exactly as lettered in finals.** Generated prompt text is a draft; this section is the letterer's master (proof finals against it — esp. song-word swaps *pagi → MEMUTAR*).
+
+### Chapter 9
+- **P01 THE PAUSE:** CAPTION: "Jantungnya memerintah berputar. Tanahnya mendengarkan." | SFX: HEART BELL
+- **P02 PERAHU LANGKAH DOCKS:** NAKHODA SARI: "Jalur langkah bersih! Merapat mantap!" | SFX: sails + bells
+- **P03 LEDGER MAIL:** SAILOR: "Surat nama! Untuk yang tercatat!" | SFX: tags clink
+- **P04 FEAST OF ENTRY:** MOTHER: "Makan! Tanah sudah mencatat kita!" | SFX: celebration
+- **P05 MARKET ROOT-BRIDGE STRAIN:** DOCKWORKER: "Tali akar— tiga lagi!" | SFX: root CREAK
+- **P06 BUOYS AT THE LEGS:** SURVEYOR: "Tandai kaki kirinya." | SFX: chain clink
+- **P07 THE CIRCLE STEP:** CAPTAIN SARI (from ship): "Lingkarannya rapi. Terlalu rapi." | SFX: step rhythm
+- **P08 CIRCLE SONG (MARKET KIDS):** CHILDREN (caption song): "Satu pulau berangkat MEMUTAR…" | SFX: clapping
+- **P09 JAKA MAPS THE CIRCLE:** JAKA: "Lentera-lenteranya membuat lingkaran." | SFX: pencil
+- **P10 TWO RHYTHMS:** LARAS (caption): "Jantungnya berdenyut dua arah." | SFX: double pulse
+- **P11 ANKLE WORK - CIRCLE TURN:** STEP-KEEPER (work notes): | SFX: bell cadence
+- **P12 CITRA'S ORDER:** CITRA: "Ibuku menyuruhku bernyanyi untuk lingkaran." | SFX: bell token
+- **P13 STILLNESS ON DECK:** DIMAS: "Aku tetap diam di kapal pun!" | SFX: deck creak
+- **P14 EXTRA PLATE ABOARD:** NAKHODA SARI: "Keberuntungan butuh tempat duduk." | SFX: galley steam
+- **P15 NEW LEDGER PAGE:** RETNO: "Halaman baru. Nama-nama baru." | SFX: page snap
+- **P16 TALLY FORTY:** RETNO (caption): "Empat puluh langkah total. Kami menghitung sisanya dari sini." | SFX: carving
+- **P17 CHAIN AT THE JOINT:** SURVEYOR: "Kencangkan." | SFX: chain taut
+- **P18 LANTERNS IN CIRCLE:** CAPTION: "Cantik. Dan itu masalahnya." | SFX: night bells
+- **P19 CLIFFHANGER - THE EAR TURNS:** (humming notes only) | SFX: two rhythms clash
+### Chapter 10
+- **P01 PRACTICE TURN:** BELL TOWER (SFX): TENG TENG | SFX: bells
+- **P02 EDGE GROAN:** ELDER: "Latihan putaran. Pegang anak-anak." | SFX: GROUND GROAN
+- **P03 EVACUATION BY NAMES:** RETNO: "Nama! Naik! Nama! Naik!" | SFX: oars
+- **P04 THE KNEE BRACE:** CREW FOREMAN: "Tahan lututnya! Pelan!" | SFX: root strain
+- **P05 CARRYING THE SHRINE:** WIDOW: "Hati-hati. Dewa kita berat sebelah." | SFX: ropes
+- **P06 HOUSES TILT:** (no dialogue) | SFX: creaks
+- **P07 SEPARATION:** CAPTAIN SARI (from ship): "Dia lepas dengan rapi. Syukurlah." | SFX: water parting
+- **P08 NEW ISLAND CHEER:** CHILDREN: "Pulau kami! Pulau kami!" | SFX: cheers
+- **P09 PERAHU LANGKAH RESCUE:** NAKHODA SARI: "Air dan beras! Nama dicatat!" | SFX: ropes splash
+- **P10 BHAGAWAN'S LATE VERSE:** BHAGAWAN (soft): "…sudah lepas…" | SFX: bell fade
+- **P11 CITRA NAMES THEM:** CITRA: "Dicatat. Kalian rumah." | SFX: tags
+- **P12 STILLNESS ACROSS WATER:** DIMAS: "Siapa goyang kalah! Dari jauh pun!" | SFX: laughter across water
+- **P13 MAP OF THE SHED:** JAKA: "Dia tidak hilang. Dia tertinggal… dengan sengaja." | SFX: pencil
+- **P14 ENTERED IN STANDING:** RETNO: "Tercatat berdiri." | SFX: pencil firm
+- **P15 APOLOGY WITHOUT WORDS:** (no dialogue) | SFX: wind
+- **P16 THE KEEPER LISTENS:** (humming notes carried on wind) | SFX: hum carry
+- **P17 FEAST ON NEW LAND:** MOTHER (new island): "Makan di tanah baru." | SFX: celebration soft
+- **P18 ORDERS FOR TOMORROW:** RUNNER: "Besok putaran latihan lagi!" | SFX: rapid bells
+- **P19 CLIFFHANGER - ANOTHER TURN:** CAPTION: "Besok tanahnya berputar lagi. Dan sesuatu akan lepas." | SFX: groan distant
+### Chapter 11
+- **P01 ANKLE DAWN WORK:** FOREMAN: "Hati-hati lututnya licin!" | SFX: bells work
+- **P02 FERRY STUCK:** PASSENGER: "Kami baik-baik saja! Mungkin!" | SFX: rope strain
+- **P03 INSTINCT HUM:** (humming notes only) | SFX: hum enters score motif
+- **P04 THE TURN THAT MATCHES HER:** CREW LEAD (whisper): "Dia berbelok ke… anak itu?" | SFX: giant turn boom soft
+- **P05 JAKA SEES:** JAKA (caption): "Bukan angin. Bukan lonceng." | SFX: pencil stops
+- **P06 WRITES IT DOWN:** (no dialogue) | SFX: book close
+- **P07 RETNO NOTICES TOO:** RETNO (caption): "Aku pernah melihat ini. Lima belas tahun lalu." | SFX: pulse
+- **P08 BELL STOPS:** (bell cut off) | SFX: silence beat
+- **P09 UNAWARE, HELPING:** MOTHER PASSENGER: "Terima kasih, nak—" | SFX: relief laugh
+- **P10 DIMAS IMITATES:** DIMAS (humming notes): | SFX: child hum
+- **P11 CITRA WITNESSES KINDNESS:** CITRA (caption): "Tanahnya mendengarkan anak-anak." | SFX: soft notes
+- **P12 SURVEYOR TURNS DATA:** SURVEYOR: "Titik beloknya… berkelompok." | SFX: chalk
+- **P13 TWO CADENCES WAR:** (two rhythms clash, no words) | SFX: rhythm war
+- **P14 THE PAUSE BETWEEN:** JAKA: "Jangan hum—" (cut by tilt) | SFX: frozen
+- **P15 NIGHT ARROWS:** (no dialogue) | SFX: night pencil
+- **P16 SOOTHING DIMAS:** CAPTION: "Aku sudah melakukan ini sejak kecil." | SFX: hum + pulse one
+- **P17 NIGHT COMPENSATION:** BHAGAWAN (whisper): "Bukan kamu yang salah, nak." | SFX: stone scrape
+- **P18 TWO CORRIDORS:** NAKHODA SARI (distant): "Dua jalan malam ini." | SFX: lantern bells
+- **P19 CLIFFHANGER - MARGIN NAME:** CAPTION: "Aku mulai menuliskan dia di peta." | SFX: book close + pulse
+### Chapter 12
+- **P01 CHART OF A DROWNED HOME:** VAN DER MEER (soft): "Ini tanahku. Di bawah sana." | SFX: paper waves
+- **P02 MOTHER'S HANDS (memory silhouette):** MOTHER (memory notes only): | SFX: soft music
+- **P03 CHAINS AT THE LEG:** SURVEYOR: "Ankle-nya tidak suka." | SFX: chain taut
+- **P04 MARKET ROOT-BRIDGE II:** DOCKMASTER: "Tali baru! Semua tali!" | SFX: root groan
+- **P05 SUPPLYING THE SHED:** SAILOR: "Dari ibu! Dengan nama tercatat!" | SFX: cheers
+- **P06 THE OFFER:** VAN DER MEER: "Berikan rute lentera. Aku beri tanah kering." SARI: "Tanahku bukan untuk dijual, Kolonel." | SFX: gulls
+- **P07 CHOIR ORDER (sharp turn):** CITRA (caption): "Putaran tajam untuk menakutkan kapal." | SFX: bell
+- **P08 WORKERS SING SHARP:** FOREMAN: "Putaran tajam! Semua pegang!" | SFX: urgent bells
+- **P09 MARKET EDGE GROANS:** MARKET WOMAN: "Daganggan tinggal! Orang dulu!" | SFX: crackles
+- **P10 ROPEWAY RACE TO MARKET:** JAKA: "Pasar di momentum!" | SFX: pulley scream
+- **P11 STILL ON MARKET DECK:** DIMAS: "Aku masih menang!" | SFX: crates
+- **P12 URGENT LEDGER ENTRY:** RETNO: "Nama pasar! Cepat! Semua naik!" | SFX: pencil fast
+- **P13 TOO LATE VERSE:** BHAGAWAN (singing fading): "…berangkat MEMUTAR…" | SFX: bell fade
+- **P14 CHAINS TIGHTEN (Van watches):** VAN DER MEER (quiet): "Tetaplah membeku untukku." | SFX: chain hum
+- **P15 THE SHEDDING OF THE PIER:** CAPTAIN SARI (from ship): "Namai! Semua tercatat!" | SFX: parting water
+- **P16 RESCUE LANTERNS:** SAILOR: "Lantera langkah! Kami di sini!" | SFX: lantern bells
+- **P17 CONFRONTATION ON PLATFORM:** SARI: "Tanah yang lepas tetap rumah orang." VAN: "Dan rumah yang tenggelam tetap tanahku." | SFX: wind sails
+- **P18 NEW ISLET ON CIRCLE MAP:** JAKA: "Di luar lingkaran… ada pulau baru." | SFX: pencil
+- **P19 CLIFFHANGER - TOMORROW'S TURN:** CAPTION: "Besok, tanahnya berputar lagi. Dan pasar belum selesai lepas." | SFX: groan + bell
+
 ## CHAPTER 9 — Jantung Memerintah (The Heart Commands)
 **Story:** After Arc 1 pause: Heart bells order the circle; Perahu Langkah docks (Captain Sari intro by action); feast of entry; Market root-bridge strains; step tally lock 40 total / 27 remaining revealed. Cliffhanger: ankle giant turns toward Laras's hum against the circle song.  **Council chapter score (post-fix): 84/100.**
 

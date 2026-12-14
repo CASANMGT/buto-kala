@@ -13,7 +13,7 @@
 - **Lettering (final pass, not generator text):** dialogue = clean manga lettering font, 9–10.5pt equiv., black on white balloons; Laras captions = italic hand-style in cream boxes with thin black border; SFX = drawn/placed display lettering (KANJI-style impact shapes, Indonesian onomatopoeia text as specified per page); song lines = centred musical caption boxes.
 - **Safe zones:** no faces, balloons, or SFX inside trim margins; title logo never over faces.
 
-## §2. FULL TEXT SCRIPT (letterer's master — every word that must appear)
+## §2 FULL TEXT SCRIPT (Lettering Master) — every word that must appear
 **COVER:** BUTO KALA / Pulau yang Berjalan / (bottom small) Bab 1 — Laut yang Hilang
 **J01** Caption: "Lautnya pergi hari Selasa. Bukan surut. Pergi." · Caption2: "Tanah ini bernapas. Normal, Selasa." · SFX: "…step… step…"
 **J02** Citra: "Aku berdandan untuk festival. Bukan geologi." · Laras: "Pakai saja untuk tanah yang ada."

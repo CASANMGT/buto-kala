@@ -6,6 +6,71 @@
 PUBLISH MANGA PAGE - Delicate Watercolour Linework style: ultra-fine elegant ink linework, graceful youthful faces with large expressive eyes and realistic proportions, soft luminous watercolour-like shading in colour pages and delicate graded screentones with fine hatching in B&W pages, airy atmospheric light, refined woven-cloth detail, melancholic beauty. Professional shonen manga manuscript, right-to-left panel flow, clean panel borders. Letter ALL specified dialogue EXACTLY inside clean white balloons/caption boxes - no extra words, no invented text. No modern objects, no western medieval armor, no chibi, no gore. 1856 alt-history Indonesia.
 CAST: LARAS 17 Indonesian girl warm medium-brown skin long wavy black ponytail faded red cord scar through left eyebrow indigo clothes rope harness keris at hip. JAKA 17 boy tan skin messy black hair sketchbook ochre jacket. CITRA 18 noblewoman low bun gold flower pin maroon-gold dress. RETNO 34 captain eyepatch over left eye short greying hair ledger under arm. BHAGAWAN 45 priest white udeng cream-white robes trembling right hand. DIMAS 9 boy round face gap-tooth cream shirt. STEP-KEEPER GIANTS huge gentle humans fused pale blade at skull base festival paint peeling prayer beads in skin.
 ```
+
+## §2 FULL TEXT SCRIPT (Lettering Master) — ALL DIALOGUE / CAPTIONS / SFX
+**Chapters 2-4 · 57 pages · Every line below MUST appear exactly as lettered in finals.** Generated prompt text is a draft; this section is the letterer's master (proof finals against it — esp. song-word swaps *pagi -> MEMUTAR*).
+
+### Chapter 2
+- **P01 DAWN AFTER THE STEP:** CAPTION: "Pagi setelah tanahnya berjalan. Tetap berjalan." | SFX: birds scattering
+- **P02 BREAKFAST ON A TILT:** DIMAS: "Diam! Menang lagi!" | SFX: pots clink
+- **P03 JAKA MEASURES THE WORLD:** JAKA: "Aku tidak menggambar tempat lagi. Aku menggambar langkah." | SFX: pencil scratch
+- **P04 SEAM FERRY:** OPERATOR: "Pelan-pelan. Tanahnya sedang berpikir." | SFX: rope CREEK
+- **P05 SUMBERREJO OCEAN (reveal):** VILLAGER: "Perahu di alun-alun kami…" | SFX: gulls crying inland
+- **P06 SURVEYORS:** SURVEYOR: "Gambar ulang. Semua." | SFX: tripod stakes TENG
+- **P07 RETNO KNOWS THIS RIDGE:** RETNO: "Aku pernah melihat punggung ini datang. Lima belas tahun lalu." | SFX: pulse sub-bass
+- **P08 STEP BELL DRILL:** MOTHER (calm): "Pegang. Lewat." | SFX: STEP soft, bells
+- **P09 SHOULDER FARMS WORK:** FARMERS (chanting work song, notes only): | SFX: water rush
+- **P10 LARAS HELPS THE GIANT:** LARAS: "Pelan. Pelan." GIANT (humming, notes): | SFX: bucket creak
+- **P11 THE OTHER WORD:** CHILD (song caption): "Satu pulau berangkat pagi…" | SFX: clapping rhythm
+- **P12 MARKER SECRET:** (no dialogue) | SFX: stone scrape
+- **P13 SALT LINE THIN:** BHAGAWAN (soft): "Tetap. Tetap di garisnya." | SFX: bell
+- **P14 FLAG ON MOVING SHORE:** SURVEYOR: "Titik tetap." RETNO: "Tidak ada yang tetap di sini." | SFX: flag snap
+- **P15 STILLNESS CHAMPIONSHIP:** DIMAS: "Aku masih diam!" | SFX: crowd laugh
+- **P16 SHOULDER CAMP DUSK (foreshadow):** CAPTAIN: "Tidur di bahunya malam ini." | SFX: night insects, pulse
+- **P17 THE CADENCE LEANS:** (humming notes only, no words) | SFX: heartbeat syncs
+- **P18 JAKA'S ARROW:** JAKA (small): "…Nanti saja kubilang." | SFX: pencil close
+- **P19 CLIFFHANGER - FLAG IN THE SEA:** CAPTION: "Tanahnya berjalan lagi semalam. Peta kami tertinggal di pantai." | SFX: surf + step
+### Chapter 3
+- **P01 WORK AT THE JOINT:** STEP-KEEPER (working chant, notes): | SFX: bell TENG pattern
+- **P02 HOW TURNS WORK:** FOREMAN: "Giliran dengkul! Dorong bahu!" | SFX: creaks, shouts
+- **P03 THE CORRECTION (public):** BHAGAWAN (singing, caption): "Satu pulau berangkat MEMUTAR…" | SFX: notes burst
+- **P04 JAKA'S SECRET MAP:** JAKA (mutter): "Bukan angin. Bukan lonceng. Dia." | SFX: pencil fast
+- **P05 MINI-SAVE AT THE CART:** LARAS (humming): | SFX: notes, brake wood
+- **P06 RETNO LISTENS AGAIN:** RETNO (whisper balloon): "…Karta… pelan…" | SFX: pulse
+- **P07 GRANDMOTHER'S HANDS (flashback, soft colour):** GRANDMOTHER (caption): "Ikuti iramanya, sayang. Jangan melawan tanahnya." | SFX: soft gamelan
+- **P08 HEART BELLS:** (bells only) | SFX: TENG… TENG…
+- **P09 SURVEYORS MEASURE FOOTPRINTS:** SURVEYOR: "Ini bekas kaki. Di laut." | SFX: chain clink
+- **P10 THE LEDGER PAGE:** RETNO: "Yang tercentang, yang tetap terhubung." | SFX: page turn
+- **P11 NOT TICKED:** LARAS: "Pantai Anyar tidak ada." RETNO: "Belum pernah masuk daftar." | SFX: silence
+- **P12 CITRA'S REPORT (defence of circle):** CITRA: "Memutar membuat kita hidup. Berhenti membuat kita tenggelam." | SFX: wind
+- **P13 MINI SONG DUEL:** CHILDREN A: "…berangkat pagi…" CHILDREN B: "…berangkat MEMUTAR…" | SFX: clapping clash
+- **P14 KIND DEFLECTION:** BHAGAWAN: "Makan dulu. Anak yang lapar mendengar hal yang salah." | SFX: soft laugh
+- **P15 NIGHT SHOULDER MEAL:** RETNO (soft): "…yang tetap… yang tersambung…" | SFX: fire crackle
+- **P16 THE STEP THROUGH DINNER:** DIMAS: "Lagi! Aku menang diam!" | SFX: STEP + laughter
+- **P17 MARKER PATTERN:** JAKA (caption): "Mereka tidak menandai jalan. Mereka menandai lingkaran." | SFX: stones click
+- **P18 THIRTEEN NIGHTS LEFT (tally):** RETNO: "Tanah ini memilih. Cepat atau lambat, dia memilih." | SFX: carving scrapes
+- **P19 CLIFFHANGER - UNTICKED:** CAPTION: "Daftarnya punya nama-nama yang selamat. Kami tidak ada di dalamnya." | SFX: distant ship bell
+### Chapter 4
+- **P01 CAMP ON THE SHOULDER:** CAPTION: "Malam pertama kami tidur di bahu tanah kami." | SFX: pulse slow
+- **P02 CITRA COOKS BADLY:** CITRA: "Nasi ini… berimprovisasi." JAKA: "Ia berteriak." | SFX: pot bubble
+- **P03 MAP OF THE PULSE:** JAKA: "Langkahnya punya irama. Irama bisa digambar." | SFX: soft notes
+- **P04 STILLNESS SLEEPING GAME:** (no dialogue, small giggles) | SFX: night air
+- **P05 THE LEAN (Rule 5 plant):** (humming notes only) | SFX: heartbeat follows hum
+- **P06 NIGHT WATCH AT STONES:** BHAGAWAN (whisper): "Jangan sekarang. Jangan dengannya." | SFX: bell wrong-note
+- **P07 STEP AT BREAKFAST (routine):** MOTHER (off-panel relay): "Pegang! Lewat!" | SFX: STEP + clatter saved
+- **P08 IRRIGATION RACE:** FARMER: "Air naik! Tahan— tahan—" | SFX: water rush
+- **P09 SHOES VS GEOLOGY II:** CITRA: "Sepatu ini sudah resign." | SFX: squelch
+- **P10 RETNO, FIFTEEN YEARS AGO (silhouette memory):** CAPTAIN (caption): "Aku kehilangan separuh timku saat tanah memilih jalan lain." | SFX: memory wind
+- **P11 MAP HAND WRONG AGAIN:** LARAS: "Itu yang kedua, Jaka." JAKA: "…Yang pertama juga aku." | SFX: stone scrape
+- **P12 WORKERS' SONG:** CREW (chant notes): | SFX: work bells
+- **P13 SALT LINE AT NEW GATE:** BHAGAWAN: "Tetap di garisnya. Tetap." | SFX: salt sprinkle
+- **P14 FLOWER BY THE PLATE (camp reprise):** DIMAS: "Buat yang berjalan jauh." | SFX: morning birds
+- **P15 SHIP LANTERNS ON HORIZON:** CAPTAIN: "Mereka menandai jalan kami sebelum kami tahu." | SFX: far bell
+- **P16 THE WORDLESS RHYTHM:** (no dialogue) | SFX: pulse = hum tempo
+- **P17 DECISION TO FOLLOW THE STEP HOME:** LARAS: "Kita ikut langkahnya pulang. Bukan loncengnya." | SFX: wind
+- **P18 CHILDREN SING IT TRUE:** CHILDREN (caption song): "Satu pulau berangkat pagi…" | SFX: clapping in pulse
+- **P19 CLIFFHANGER - FOOTPRINT IN THE SEA:** CAPTION: "Kami berhenti mengejar tanahnya. Kami mulai mengikutinya pulang." | SFX: STEP + surf
+
 ## CHAPTER 2 — Jalan yang Berbelok (The Bending Road)
 **Story:** Ch.1's step aftermath: island keeps walking; group follows bent roads to the inland-ocean village; surveyors arrive; Retno's recognition; Jaka's marker secret; mini-shed foreshadow. Ends with flag planted in sea that the island has already left.
 
