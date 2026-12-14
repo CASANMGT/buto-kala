@@ -5,7 +5,7 @@
 >
 > *"Aku mau pulang sebelum tanahnya pergi!"* — I want to go home before the land leaves.
 
-**Status:** Storyline approved by simulated editor council (86/100, conditional GO) · 64 chapters / 8 arcs · Teen dark adventure (13–17) · Indonesia-first franchise concept
+**Status:** Storyline approved by simulated editor council (86/100, conditional GO) · **Ch.1–28 publish-ready (full dialogue) complete** · Target 64 chapters / 8 arcs · Teen dark adventure (13–17) · Indonesia-first franchise concept
 
 ## Read in this order
 1. **[Story List (official storyline)](BUTO_KALA_ConditionalGO_Story_List.md)** — premise, rules, cast, all 8 arcs, ending
@@ -14,17 +14,27 @@
 4. **[Anime Step 1 Spec Script](BUTO_KALA_Anime_Step1_SpecScript.md)** — Episode 1 shooting script + Step 1 episodes 1–6
 5. **[Jump Comic Process](BUTO_KALA_JumpComic_Process.md)** — 19-page weekly manga format + Ch.1 nēmu
 
-## Production packs
-- **[Ch.1 Publish-Ready Prompts](BUTO_KALA_Ch01_PublishReady_Prompts.md)** (+ `.txt` copy-paste) — cover + 19 pages, full dialogue
-- **[Ch.2–4 Publish-Ready Prompts](BUTO_KALA_Ch234_PublishReady_Prompts.md)** (+ `.txt`)
-- **[Ch.9–12 Publish-Ready Prompts — Arc 2: Lands It Sheds](BUTO_KALA_Ch912_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.9–12](BUTO_KALA_Ch912_CouncilAudit.md)
-- **[Ch.13–16 Publish-Ready Prompts — Arc 2 finale](BUTO_KALA_Ch1316_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.13–16](BUTO_KALA_Ch1316_CouncilAudit.md)
-- **[Ch.17–20 Publish-Ready Prompts — Arc 3: Choir of Mothers](BUTO_KALA_Ch1720_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.17–20](BUTO_KALA_Ch1720_CouncilAudit.md)
-- **[Ch.21–24 Publish-Ready Prompts — Arc 3 finale](BUTO_KALA_Ch2124_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.21–24](BUTO_KALA_Ch2124_CouncilAudit.md)
-- **[Ch.25–28 Publish-Ready Prompts — Arc 4: Lands It Sheds](BUTO_KALA_Ch2528_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.25–28](BUTO_KALA_Ch2528_CouncilAudit.md)
-- **[Ch.5–8 Publish-Ready Prompts — Arc 1 complete](BUTO_KALA_Ch5678_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.5–8](BUTO_KALA_Ch5678_CouncilAudit.md)
-- **[Visual Masterbook](BUTO_KALA_Visual_Masterbook.md)** — character/creature/setting sheets + ChatGPT & Nano Banana prompts
+## Production packs — all full-dialogue ready ✅
+**Official serialization format:** Jump weekly manga · 19 pages/chapter · B&W (colour pp.1–3/chapter openings) · Delicate Watercolour Linework · **every prompt embeds its exact dialogue/captions/SFX** (lettering-proof drafts — final balloons proofed against each pack's Dialogue Master before print).
+**Progress: Chapters 1–28 complete (532 pages)** · Next: Ch.29–32
+
+| Pack | Chapters | Pages | Dialogue status | Files |
+|---|---|---|---|---|
+| Ch.1 | 1 | Cover + 19 | ✅ Full text script (§2 lettering master) + embedded balloons/captions/SFX | [MD](BUTO_KALA_Ch01_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch01_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch01_Publish_CopyPaste.txt) |
+| Ch.2–4 | 2–4 | 57 | ✅ Dialogue Master + BALLOONS embedded per page | [MD](BUTO_KALA_Ch234_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch234_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch234_Publish_CopyPaste.txt) |
+| Ch.5–8 | 5–8 | 76 | ✅ Dialogue Master + BALLOONS embedded per page · [Audit](BUTO_KALA_Ch5678_CouncilAudit.md) | [MD](BUTO_KALA_Ch5678_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch5678_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch5678_Publish_CopyPaste.txt) |
+| Ch.9–12 | 9–12 | 76 | ✅ Dialogue Master + BALLOONS embedded per page · [Audit](BUTO_KALA_Ch912_CouncilAudit.md) | [MD](BUTO_KALA_Ch912_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch912_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch912_Publish_CopyPaste.txt) |
+| Ch.13–16 | 13–16 | 76 | ✅ Dialogue Master + BALLOONS embedded per page · [Audit](BUTO_KALA_Ch1316_CouncilAudit.md) | [MD](BUTO_KALA_Ch1316_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch1316_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch1316_Publish_CopyPaste.txt) |
+| Ch.17–20 | 17–20 | 76 | ✅ Dialogue Master + BALLOONS embedded per page · [Audit](BUTO_KALA_Ch1720_CouncilAudit.md) | [MD](BUTO_KALA_Ch1720_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch1720_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch1720_Publish_CopyPaste.txt) |
+| Ch.21–24 | 21–24 | 76 | ✅ Dialogue Master + BALLOONS embedded per page · [Audit](BUTO_KALA_Ch2124_CouncilAudit.md) | [MD](BUTO_KALA_Ch2124_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch2124_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch2124_Publish_CopyPaste.txt) |
+| Ch.25–28 | 25–28 | 76 | ✅ Dialogue Master + BALLOONS embedded per page · [Audit](BUTO_KALA_Ch2528_CouncilAudit.md) | [MD](BUTO_KALA_Ch2528_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch2528_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch2528_Publish_CopyPaste.txt) |
+
+**How to generate (separate ChatGPT/Nano Banana window):** paste the pack's Global Style block + one page prompt → download → rename by code (`Ch05_P01.png`…) → save to `buto_kala_art\` → final lettering proofed against the Dialogue Master (esp. the *pagi → MEMUTAR* song-word swap).
+
+**Design packs (no dialogue — by design):**
+- **[Visual Masterbook](BUTO_KALA_Visual_Masterbook.md)** — character/creature/setting sheets + ChatGPT & Nano Banana design prompts
 - **[Nano Banana Visual Pack (PDF)](BUTO_KALA_NanoBanana_Visual_Pack.pdf)**
+- **[Ch.1 Comic Prompts, 26pp colour](BUTO_KALA_Ch01_Comic_Prompts.md)** — earlier colour version, blank balloons by design; superseded for serialisation by the 19pp Jump pack above
 
 ## Audit & approval trail
 - [Story Audit Harness](BUTO_KALA_Story_Audit_Harness.md) · [Editor Harness v2](BUTO_KALA_EditorHarness.md)
