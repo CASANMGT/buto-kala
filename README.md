@@ -20,6 +20,7 @@
 - **[Ch.9–12 Publish-Ready Prompts — Arc 2: Lands It Sheds](BUTO_KALA_Ch912_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.9–12](BUTO_KALA_Ch912_CouncilAudit.md)
 - **[Ch.13–16 Publish-Ready Prompts — Arc 2 finale](BUTO_KALA_Ch1316_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.13–16](BUTO_KALA_Ch1316_CouncilAudit.md)
 - **[Ch.17–20 Publish-Ready Prompts — Arc 3: Choir of Mothers](BUTO_KALA_Ch1720_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.17–20](BUTO_KALA_Ch1720_CouncilAudit.md)
+- **[Ch.21–24 Publish-Ready Prompts — Arc 3 finale](BUTO_KALA_Ch2124_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.21–24](BUTO_KALA_Ch2124_CouncilAudit.md)
 - **[Ch.5–8 Publish-Ready Prompts — Arc 1 complete](BUTO_KALA_Ch5678_PublishReady_Prompts.md)** (+ `.txt`) · [Council Audit Ch.5–8](BUTO_KALA_Ch5678_CouncilAudit.md)
 - **[Visual Masterbook](BUTO_KALA_Visual_Masterbook.md)** — character/creature/setting sheets + ChatGPT & Nano Banana prompts
 - **[Nano Banana Visual Pack (PDF)](BUTO_KALA_NanoBanana_Visual_Pack.pdf)**
