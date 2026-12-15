@@ -5,7 +5,7 @@
 >
 > *"Aku mau pulang sebelum tanahnya pergi!"* — I want to go home before the land leaves.
 
-**Status:** Storyline approved by simulated editor council (86/100, conditional GO) · **Ch.1–32 publish-ready (full dialogue + §2 Lettering Master) complete** · Target 64 chapters / 8 arcs · Teen dark adventure (13–17) · Indonesia-first franchise concept
+**Status:** Storyline approved by simulated editor council (86/100, conditional GO) · **Ch.1–36 publish-ready (full dialogue + §2 Lettering Master) complete** · Target 64 chapters / 8 arcs · Teen dark adventure (13–17) · Indonesia-first franchise concept
 
 ## Read in this order
 1. **[Story List (official storyline)](BUTO_KALA_ConditionalGO_Story_List.md)** — premise, rules, cast, all 8 arcs, ending
@@ -16,7 +16,7 @@
 
 ## Production packs — all full-dialogue ready ✅
 **Official serialization format:** Jump weekly manga · 19 pages/chapter · B&W (colour pp.1–3/chapter openings) · Delicate Watercolour Linework · **every prompt embeds its exact dialogue/captions/SFX** (lettering-proof drafts — final balloons proofed against each pack's Dialogue Master before print).
-**Progress: Chapters 1–32 complete (608 pages)** · Next: Ch.33–36 (Arc 5: Door 3)
+**Progress: Chapters 1–36 complete (684 pages)** · Next: Ch.37–40 (Arc 5 continued)
 
 | Pack | Chapters | Pages | Dialogue status | Files |
 |---|---|---|---|---|
@@ -29,8 +29,9 @@
 | Ch.21–24 | 21–24 | 76 | ✅ §2 Lettering Master + embedded balloons/captions/SFX per page · [Audit](BUTO_KALA_Ch2124_CouncilAudit.md) | [MD](BUTO_KALA_Ch2124_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch2124_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch2124_Publish_CopyPaste.txt) |
 | Ch.25–28 | 25–28 | 76 | ✅ §2 Lettering Master + embedded balloons/captions/SFX per page · [Audit](BUTO_KALA_Ch2528_CouncilAudit.md) | [MD](BUTO_KALA_Ch2528_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch2528_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch2528_Publish_CopyPaste.txt) |
 | Ch.29–32 | 29–32 | 76 | ✅ §2 Lettering Master (built-in) + embedded balloons/captions/SFX per page · [Audit](BUTO_KALA_Ch2932_CouncilAudit.md) | [MD](BUTO_KALA_Ch2932_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch2932_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch2932_Publish_CopyPaste.txt) |
+| Ch.33–36 | 33–36 | 76 | ✅ §2 Lettering Master (built-in) + embedded balloons/captions/SFX per page · [Audit](BUTO_KALA_Ch3336_CouncilAudit.md) | [MD](BUTO_KALA_Ch3336_PublishReady_Prompts.md) · [PDF](BUTO_KALA_Ch3336_PublishReady_Prompts.pdf) · [.txt](BUTO_KALA_Ch3336_Publish_CopyPaste.txt) |
 
-**✅ Lettering verification (all packs):** Every Publish-Ready pack above contains (1) a **§2 FULL TEXT SCRIPT (Lettering Master)** listing every caption, balloon and SFX in reading order, and (2) **embedded balloons/captions/SFX in each page prompt** (Ch.1: §2 master + per-page lines · Ch.2–4: 57 master entries · Ch.5–28: 76 master entries per pack). Total verified: **608 pages, Ch.1–32**. Generated text remains a draft — finals are proofed against §2 before print.
+**✅ Lettering verification (all packs):** Every Publish-Ready pack above contains (1) a **§2 FULL TEXT SCRIPT (Lettering Master)** listing every caption, balloon and SFX in reading order, and (2) **embedded balloons/captions/SFX in each page prompt** (Ch.1: §2 master + per-page lines · Ch.2–4: 57 master entries · Ch.5–36: 76 master entries per pack). Total verified: **684 pages, Ch.1–36**. Generated text remains a draft — finals are proofed against §2 before print.
 
 **How to generate (separate ChatGPT/Nano Banana window):** paste the pack's Global Style block + one page prompt → download → rename by code (`Ch05_P01.png`…) → save to `buto_kala_art\` → final lettering proofed against §2 (esp. the *pagi → MEMUTAR* song-word swap).
 
